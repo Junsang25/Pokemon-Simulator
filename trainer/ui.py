@@ -282,6 +282,19 @@ def handler(app, port):
     return H
 
 
+class Server(ThreadingHTTPServer):
+    allow_reuse_address = False     # 윈도우에서 다른 프로그램이 쓰는 포트에 겹쳐 열리는 것을 막는다
+
+
+def open_server(app, port):
+    for p in range(port, port + 20):
+        try:
+            return Server(('127.0.0.1', p), handler(app, p)), p
+        except OSError:
+            continue
+    raise SystemExit('빈 포트를 찾지 못했어요. --port 로 다른 번호를 주세요.')
+
+
 def latest_run(out):
     runs = glob.glob(os.path.join(out, '*', 'state.json'))
     if not runs:
@@ -298,8 +311,8 @@ def main():
     a = ap.parse_args()
     run = os.path.join(a.out, a.run) if a.run else latest_run(a.out)
     app = App(run)
-    srv = ThreadingHTTPServer(('127.0.0.1', a.port), handler(app, a.port))
-    url = f'http://127.0.0.1:{a.port}/'
+    srv, port = open_server(app, a.port)
+    url = f'http://127.0.0.1:{port}/'
     print(f'{os.path.basename(run)} {app.gen}세대 AI 준비 완료. 브라우저에서 {url} 을 여세요. 끝내려면 이 창을 닫으면 돼요.', flush=True)
     if not a.no_open:
         webbrowser.open(url)
