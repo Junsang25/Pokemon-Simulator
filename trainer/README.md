@@ -15,6 +15,16 @@ python -m trainer.run --preset stage1 --hours 8
 1차 학습. 8시간이 지나면 그 세대까지만 하고 멈춘다. Ctrl+C 로 꺼도 되고, 같은 명령을 다시 실행하면 마지막으로 끝난 세대부터 이어서 한다.
 
 ```powershell
+.\play.bat
+```
+브라우저 화면에서 AI와 대전. 탐색기에서 `play.bat`을 두 번 눌러도 된다. 가장 최근에 학습한 AI를 쓴다.
+
+```powershell
+python -m trainer.diagnose --run stage1
+```
+학습이 제대로 됐는지 채점. 결과는 실행 폴더의 `진단.txt`에 남는다.
+
+```powershell
 python -m trainer.play --run stage1
 ```
 학습한 AI와 직접 대전. `--watch` 를 붙이면 AI끼리 두는 것을 승률과 함께 구경한다.
@@ -73,7 +83,8 @@ python -m trainer.run --preset stage2 --init "$HOME\pokemon-ai-runs\stage1\nets\
 | `preview.py` | 선출 60x60 승률표 |
 | `builder.py` | 1:1 상성표와 파티 진화 |
 | `arena.py` | 여러 프로세스로 배틀 돌리기 |
-| `run.py` / `play.py` | 학습 실행 / 직접 대전 |
+| `run.py` / `diagnose.py` | 학습 실행 / 학습이 제대로 됐는지 채점 |
+| `ui.py`, `ui.html` / `play.py` | 브라우저 대전 화면 / 터미널 대전 |
 
 ## 알려진 한계
 
@@ -81,3 +92,11 @@ python -m trainer.run --preset stage2 --init "$HOME\pokemon-ai-runs\stage1\nets\
 - 상대 세트 추정은 드러난 기술·도구·특성·선출만 쓴다. 받은 데미지나 선공 여부로 좁히는 것은 아직 없다 (세트가 여러 개가 되는 2단계에서 필요).
 - 상대의 교체 습관 같은 버릇은 기억하지 않는다. 혼합 전략은 상대가 최선을 다한다고 가정한다.
 - Smogon 통계는 기술·도구·배분이 따로 집계되어 있어서, 대표 세트는 각각의 1위를 합친 근사치다. 구애 도구에는 변화기를 넣지 않는다.
+
+## 다음 단계 계획: GPU 활용
+
+지금은 CPU만 쓴다. 한 세대 4~11분 중 신경망 학습은 11~16초뿐이라 GPU만 붙여서는 거의 빨라지지 않는다. GPU가 의미 있어지는 순서:
+
+1. CUDA용 PyTorch 설치 (`learn.py`는 GPU가 보이면 자동으로 쓴다)
+2. 신경망을 키운다. 이때 배틀 중 승률 계산도 무거워지므로, 여러 배틀의 계산을 모아 GPU에서 한 번에 처리하는 서버 프로세스를 둔다
+3. 시뮬레이터 자체의 속도는 GPU와 별개로 개선한다

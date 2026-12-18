@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>포켓몬 배틀: 나 vs AI</title>
+<style>
+:root{--bg:#f3f4f1;--card:#fff;--ink:#1d2421;--sub:#626c67;--line:#d9ddd8;--accent:#1f6f54;--hp:#2f9e62;--mid:#d69a1c;--low:#cf4436}
+@media (prefers-color-scheme:dark){:root{--bg:#151917;--card:#1f2522;--ink:#e9eeeb;--sub:#9aa6a0;--line:#343c38;--accent:#58b892;--hp:#46b87a;--mid:#e0ae3f;--low:#e5675a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+h1{font-size:18px;margin:0}h2{font-size:15px;margin:18px 0 8px}
+.sub{color:var(--sub);font-size:13px}.grow{flex:1}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;text-align:left}
+button:hover:not(:disabled){border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+button.main{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700}
+button.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.battle{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px}
+.col{display:grid;gap:12px;align-content:start}
+@media (max-width:800px){.battle{grid-template-columns:minmax(0,1fr)}}
+.name{font-weight:700;font-size:17px}.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.t{font-size:12px;color:#fff;border-radius:4px;padding:1px 6px;white-space:nowrap;text-shadow:0 1px 1px #0006}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 6px;white-space:nowrap}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;transition:width .4s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+#log{height:420px;overflow:auto;font-size:13.5px;white-space:pre-wrap}
+#log b{display:block;margin-top:8px;color:var(--accent)}
+.fainted{opacity:.45;text-decoration:line-through}
+#rate svg{width:100%;height:56px;display:block}
+.big{font-size:20px;font-weight:700}
+.err{color:var(--low)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header><h1>나 vs AI</h1><span class="sub" id="gen"></span><span class="grow"></span><button id="restart" hidden>새 판 고르기</button></header>
+<p class="err" id="err" role="alert" hidden></p>
+<section id="menu"></section>
+<section id="team" hidden></section>
+<section id="battle" class="battle" hidden>
+  <div class="col">
+    <div class="card" id="foe"></div>
+    <div class="card" id="me"></div>
+    <div class="card" id="act"><div id="ask" class="sub" style="margin-bottom:8px" aria-live="polite"></div><div id="opts"></div></div>
+  </div>
+  <div class="col">
+    <div class="card" id="rate"></div>
+    <div class="card" id="log" tabindex="0" aria-label="배틀 기록"></div>
+  </div>
+  <div class="card" id="result" style="grid-column:1/-1" hidden></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const COLOR={Normal:'#7d7d6b',Fire:'#d8622a',Water:'#3f74d1',Electric:'#b98d00',Grass:'#4a9437',Ice:'#3b9c9c',Fighting:'#b02c26',Poison:'#8d3a8c',Ground:'#a9853a',Flying:'#7a68c9',Psychic:'#d4406f',Bug:'#7d8c17',Rock:'#8f7c2c',Ghost:'#62508a',Dragon:'#5a2fd8',Dark:'#5c4a3d',Steel:'#75758f',Fairy:'#c2608c'};
+const ST={brn:'화상',par:'마비',psn:'독',tox:'맹독',slp:'잠듦',frz:'얼음'};
+function el(tag,attrs={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==='on')e.onclick=v;else if(k==='style')e.style.cssText=v;else if(v===true)e.setAttribute(k,'');else if(v!==false&&v!=null)e.setAttribute(k,v)}
+ e.append(...kids.flat(Infinity).filter(k=>k!=null&&k!==false));return e}
+const types=m=>m.types.map((t,i)=>el('span',{class:'t',style:`background:${COLOR[t]||'#777'}`},m.types_ko[i]));
+async function post(url,body){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json();if(!r.ok)throw Error(j.error||'요청이 실패했어요.')}
+function fail(m){$('err').hidden=!m;$('err').textContent=m||''}
+let MENU,chosen=[],foeKind='top',picks=[],shown='',showRate=true,inMenu=true;
+
+function setCard(m,attrs){return el('button',attrs,el('div',{class:'row'},el('strong',{},m.mega||m.name),types(m)),el('div',{class:'sub'},`${m.item} · ${m.ability}`),el('div',{class:'sub'},m.moves.map(x=>x.name).join(', ')))}
+function drawMenu(){
+ const M=$('menu');M.replaceChildren();
+ const start=b=>post('/new',{...b,foe:foeKind}).then(()=>{inMenu=false;picks=[];shown='';fail();tick()}).catch(e=>fail(e.message));
+ M.append(el('h2',{},'상대 AI의 파티'),el('div',{class:'row'},[['top','빌더가 만든 상위 파티'],['random','무작위 파티']].map(([k,t])=>el('button',{class:foeKind===k?'on':'','aria-pressed':foeKind===k,on:()=>{foeKind=k;drawMenu()}},t))));
+ M.append(el('h2',{},'내 파티 고르기'),el('div',{class:'grid'},
+  MENU.top.map((t,i)=>el('button',{on:()=>start({kind:'top',index:i})},el('strong',{},`빌더 ${i+1}위 파티`),el('div',{class:'sub'},t.map(m=>m.mega||m.name).join(', ')))),
+  el('button',{on:()=>start({kind:'random'})},el('strong',{},'무작위 파티'),el('div',{class:'sub'},'통계 사용률에 따라 뽑아요'))));
+ M.append(el('h2',{},`직접 6마리 고르기 (${chosen.length}/6)`),el('div',{class:'row',style:'margin-bottom:8px'},el('button',{class:'main',disabled:chosen.length!==6,on:()=>start({kind:'custom',keys:chosen})},'이 파티로 시작'),el('span',{class:'sub'},'도구가 겹치면 그 포켓몬이 다음으로 많이 쓰는 도구로 바뀌어요.')),
+  el('div',{class:'grid'},MENU.pool.map(m=>setCard(m,{class:chosen.includes(m.key)?'on':'','aria-pressed':chosen.includes(m.key),on:()=>{chosen=chosen.includes(m.key)?chosen.filter(k=>k!==m.key):chosen.length<6?[...chosen,m.key]:chosen;const y=scrollY;drawMenu();scrollTo(0,y)}}))));
+}
+function drawTeam(s){
+ const T=$('team');T.replaceChildren(el('h2',{},'상대 파티'),el('div',{class:'grid'},s.foe_team.map(m=>el('div',{class:'card'},el('div',{class:'row'},el('strong',{},m.name),types(m))))),
+  el('h2',{},'3마리를 순서대로 고르세요. 첫 번째가 선봉이에요.'),
+  el('div',{class:'grid'},s.my_team.map((m,i)=>{const n=picks.indexOf(i);const c=setCard(m,{class:n>=0?'on':'','aria-pressed':n>=0,on:()=>{picks=n>=0?picks.filter(x=>x!==i):picks.length<3?[...picks,i]:picks;drawTeam(s)}});if(n>=0)c.prepend(el('div',{style:'color:var(--accent);font-weight:700'},n?`${n+1}번째`:'선봉'));return c})),
+  el('p',{},el('button',{class:'main',disabled:picks.length!==3,on:()=>answer(s,picks)},'이 3마리로 시작')));
+}
+function answer(s,v){post('/act',{ticket:s.pending.ticket,value:v}).then(tick).catch(e=>fail(e.message))}
+function hpbar(p){return el('div',{class:'bar'},el('i',{style:`width:${p}%;background:var(--${p>50?'hp':p>20?'mid':'low'})`}))}
+function info(m){return[m.status&&el('span',{class:'tag'},ST[m.status]),Object.entries(m.boosts).map(([k,v])=>el('span',{class:'tag'},`${k} ${v>0?'+':''}${v}`))]}
+function drawSide(box,title,side,mine,s){
+ const a=side.mons.find(m=>m.active),rest=side.mons.filter(m=>!m.active);
+ box.replaceChildren(el('div',{},el('div',{class:'row'},el('span',{class:'sub'},title),side.conds.map(c=>el('span',{class:'tag'},c)),!mine&&s.field.map(c=>el('span',{class:'tag'},c))),
+  el('div',{class:'row'},el('span',{class:'name'},a.name),types(a),info(a)),hpbar(a.hp_pct),
+  el('div',{class:'sub'},mine?`HP ${a.hp}/${a.maxhp} · ${a.item} · ${a.ability}`:`HP ${Math.ceil(a.hp_pct)}% · 도구 ${a.item??'?'} · 특성 ${a.ability??'?'}`),
+  !mine&&el('div',{class:'sub'},`본 기술: ${a.moves.join(', ')||'아직 없음'}`),
+  el('div',{class:'row sub',style:'margin-top:6px'},'대기:',rest.map(m=>el('span',{class:m.hp_pct<=0?'fainted':''},`${m.name} ${Math.ceil(m.hp_pct)}%${m.status?' '+ST[m.status]:''}`)),!mine&&side.mons.length<3&&el('span',{},`아직 안 나온 포켓몬 ${3-side.mons.length}마리`))));
+}
+function drawOpts(s){
+ const p=s.pending,O=$('opts');$("act").hidden=s.ended;
+ $('ask').textContent=s.ended?'':!p?'AI가 생각하고 있어요…':p.kind==='switch'?'다음에 내보낼 포켓몬을 고르세요.':`${s.turn}턴: 행동을 고르세요.`;
+ if(!p){O.replaceChildren();return}
+ const btn=(o,i)=>{if(o.kind==='switch'){const m=s.me.mons[o.slot];return el('button',{on:()=>answer(s,i)},el('strong',{},`교체: ${m.name}`),el('div',{class:'sub'},`HP ${m.hp}/${m.maxhp}${m.status?' · '+ST[m.status]:''}`))}
+  const m=o.move;if(!m)return el('button',{on:()=>answer(s,i)},o.label);
+  const eff=o.eff==null?'':o.eff===0?' · 효과 없음':o.eff>1?' · 효과 굉장':o.eff<1?' · 효과 별로':'';
+  return el('button',{on:()=>answer(s,i)},el('div',{class:'row'},el('strong',{},(o.mega?'메가진화 + ':'')+m.name),el('span',{class:'t',style:`background:${COLOR[m.type]||'#777'}`},m.type_ko)),el('div',{class:'sub'},`${m.cat}${m.power?' · 위력 '+m.power:''} · 명중 ${m.acc??'-'} · PP ${m.pp}${eff}`))};
+ const all=p.options.map((o,i)=>[o,btn(o,i)]),mv=all.filter(x=>x[0].kind==='move'),sw=all.filter(x=>x[0].kind==='switch');
+ O.replaceChildren(el('div',{class:'grid two'},mv.map(x=>x[1])),el('div',{class:'grid two',style:mv.length&&sw.length?'margin-top:12px':''},sw.map(x=>x[1])));
+}
+function drawRate(s){
+ const R=$('rate'),r=s.rates,now=r[r.length-1];
+ R.replaceChildren(el('div',{class:'row'},el('span',{class:'sub grow'},'AI가 계산한 내 승률'),el('button',{style:'padding:2px 8px;font-size:12px',on:()=>{showRate=!showRate;drawRate(s)}},showRate?'숨기기':'보기')));
+ if(!showRate||now==null)return;
+ const w=300,h=56,x=i=>r.length<2?0:i*w/(r.length-1),pts=r.map((v,i)=>`${x(i).toFixed(1)},${(h-v*h).toFixed(1)}`).join(' ');
+ const box=el('div');box.innerHTML=`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${w}" y1="${h/2}" y2="${h/2}" stroke="var(--line)" stroke-dasharray="4 4"/><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+ R.append(el('div',{class:'big'},`${Math.round(now*100)}%`),box);
+}
+function drawLog(s){$('log').replaceChildren(...s.log.map(l=>{const t=l.match(/^=== (턴 \d+) ===$/);return t?el('b',{},t[1]):el('div',{},l)}));$('log').scrollTop=1e9}
+function drawResult(s){
+ const R=$('result');R.hidden=!s.ended;if(!s.ended)return;
+ R.replaceChildren(el('div',{class:'big'},s.winner===0?'이겼어요!':s.winner===1?'AI가 이겼어요.':'무승부예요.'),
+  el('h2',{},'상대 파티 공개'),el('div',{class:'grid'},s.foe_sets.map(m=>el('div',{class:'card'},el('div',{class:'row'},el('strong',{},m.mega||m.name),m.picked&&el('span',{class:'tag'},'선출')),el('div',{class:'sub'},`${m.item} · ${m.ability}`),el('div',{class:'sub'},m.moves.map(x=>x.name).join(', '))))),
+  el('h2',{},'AI가 턴마다 생각한 행동 확률'),el('div',{class:'sub'},s.notes.map(n=>el('div',{},`${n.turn}턴: `+n.plan.map(([a,p])=>`${a} ${Math.round(p*100)}%`).join(', ')))));
+}
+let timer;
+async function tick(){
+ clearTimeout(timer);
+ try{
+  const s=await(await fetch('/state')).json();
+  if(!s.none&&!inMenu){
+   const key=JSON.stringify([s.pending&&s.pending.ticket,s.log.length,s.ended,s.rates.length,s.error]);
+   if(key!==shown){shown=key;
+    const inTeam=!s.me;$('menu').hidden=true;$('restart').hidden=false;$('team').hidden=!(inTeam&&s.pending);$('battle').hidden=inTeam;
+    if(s.error)fail('배틀 도중 오류가 났어요. 새 판을 시작해 주세요.\n'+s.error.trim().split('\n').pop());
+    if(inTeam){if(s.pending)drawTeam(s)}else{drawSide($('foe'),`상대 (남은 포켓몬 ${s.foe.left})`,s.foe,false,s);drawSide($('me'),'나',s.me,true,s);drawOpts(s);drawRate(s);drawLog(s);drawResult(s)}
+   }}
+ }catch(e){fail('AI 프로그램과 연결이 끊겼어요. 검은 창이 켜져 있는지 확인해 주세요.')}
+ timer=setTimeout(tick,inMenu?1500:300);
+}
+$('restart').onclick=()=>{inMenu=true;shown='';fail();$('menu').hidden=false;$('team').hidden=$('battle').hidden=true;$('restart').hidden=true;drawMenu()};
+fetch('/menu').then(r=>r.json()).then(m=>{MENU=m;$('gen').textContent=`AI ${m.gen}세대`;drawMenu();tick()});
+</script>
+</body></html>
