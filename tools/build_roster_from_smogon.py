@@ -1,7 +1,7 @@
 """Smogon M-C 통계 + 사용자 선택 엑셀 -> 입국 풀 JSON.
 규칙: 엑셀에서 원본(메가 아닌) 포켓몬 행에 X 가 없으면 포함. 메가 행의 표시는 무시하고, 원본이 포함되면 메가도 포함.
 기술은 채용률 >= min_move (기본 10%) 만 남긴다.
-사용: python tools/build_roster_from_smogon.py <smogon_dir> <selection.xlsx> <out.json> [cutoff] [min_move] [--top-n 30] [--top-k 8]
+사용: python tools/build_roster_from_smogon.py <smogon_dir> <selection.xlsx> <out.json> [cutoff] [min_move] [--top-n 30] [--top-k 8] [--items-xlsx 도구선택.xlsx]
 """
 import collections, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
@@ -16,7 +16,14 @@ def sid(s):
     return re.sub(r'[^a-z0-9]', '', s.lower())
 
 
-def main(src, xlsx, out, cut=1630, min_move=0.10, top_n=None, top_k=None):
+def excluded_items(xlsx):
+    """도구 선택 엑셀(B열 X 표시)에서 제외할 도구 ID 집합."""
+    ws = load_workbook(xlsx).active
+    return {r[3] for r in ws.iter_rows(min_row=6, values_only=True) if r[3] and str(r[1] or '').strip()}
+
+
+def main(src, xlsx, out, cut=1630, min_move=0.10, top_n=None, top_k=None, items_xlsx=None):
+    ban = excluded_items(items_xlsx) if items_xlsx else set()
     dex = get_dex()
     ws = load_workbook(xlsx)['포켓몬별 기술 Top10']
     base_kept = set()
@@ -73,7 +80,7 @@ def main(src, xlsx, out, cut=1630, min_move=0.10, top_n=None, top_k=None):
             bs = dex.species['floetteeternal' if key.startswith('floette') else sid(e['baseSpecies'])]
             abil = {sid(bs['abilities']['0']): 1.0}   # 메가 전 특성 (메가 후 특성은 엔진이 적용)
         else:
-            items = {x: round(v / n, 4) for x, v in a['Items'].most_common() if v / n >= 0.02}
+            items = {x: round(v / n, 4) for x, v in a['Items'].most_common() if v / n >= 0.02 and x not in ban}
             items = {x: p for x, p in items.items() if not dex.species.get(base, {}).get('otherFormes') or
                      not any(sid(dex.species.get(sid(f), {}).get('requiredItem', '-')) == x
                              for f in dex.species[base].get('otherFormes', []))}
@@ -87,6 +94,8 @@ def main(src, xlsx, out, cut=1630, min_move=0.10, top_n=None, top_k=None):
         species = sid(e['baseSpecies']) if is_mega and not key.startswith('floette') else (base if is_mega else key)
         roster[key] = {'species': species, 'weight': round(a['u'] / B, 5), 'mega_only': is_mega,
                        'abilities': abil, 'items': items, 'moves': moves, 'spreads': spreads}
+    if ban:
+        roster['_excluded_items'] = sorted(ban)
     json.dump(roster, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(roster) - 1, '항목 저장:', out)
 
@@ -99,5 +108,6 @@ if __name__ == '__main__':
     ap.add_argument('min_move', nargs='?', type=float, default=0.10)
     ap.add_argument('--top-n', type=int, help='원본 사용률 상위 N종만')
     ap.add_argument('--top-k', type=int, help='포켓몬별 기술 상위 K개만')
+    ap.add_argument('--items-xlsx', help='도구 선택 엑셀 (B열 X = 제외)')
     g = ap.parse_args()
-    main(g.src, g.xlsx, g.out, g.cut, g.min_move, g.top_n, g.top_k)
+    main(g.src, g.xlsx, g.out, g.cut, g.min_move, g.top_n, g.top_k, g.items_xlsx)

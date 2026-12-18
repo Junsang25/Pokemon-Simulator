@@ -76,6 +76,9 @@ class RosterPool:
             for e in self.data.values():
                 top = lambda d, n: dict(sorted(d.items(), key=lambda kv: -kv[1])[:n])
                 e['abilities'] = top(e['abilities'], k)
+                if k == 1 and e['items']:
+                    # 1순위 도구가 이미 파티에 있으면(도구 중복 금지) 다음 순위 도구를 순서대로 사용
+                    e['item_order'] = [i for i, _ in sorted(e['items'].items(), key=lambda kv: -kv[1])]
                 e['items'] = top(e['items'], k) if e['items'] else {}
                 e['moves'] = top(e['moves'], 4 if k == 1 else min(len(e['moves']), 4 + k))
                 e['spreads'] = sorted(e['spreads'], key=lambda x: -x['p'])[:k]
@@ -84,7 +87,10 @@ class RosterPool:
     def sample_set(self, key, rng, banned_items=()) -> PokemonSet:
         e = self.data[key]
         ability = _pick(rng, e['abilities'])[0]
-        items = _pick(rng, e['items'], exclude=banned_items)
+        if e.get('item_order'):
+            items = [i for i in e['item_order'] if i not in banned_items][:1]
+        else:
+            items = _pick(rng, e['items'], exclude=banned_items)
         moves = _pick(rng, e['moves'], k=4)
         sp = _pick(rng, {str(i): s['p'] for i, s in enumerate(e['spreads'])})[0]
         spread = e['spreads'][int(sp)]

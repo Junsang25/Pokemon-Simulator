@@ -17,7 +17,7 @@ python -m pytest -q tests                                       # 테스트
 
 CLI 옵션
 - `--roster` 입국 풀 JSON (기본 `sets/roster_mc_top30.json`)
-- `--mode` 세트 선택. `top1` 포켓몬마다 가장 많이 쓰인 세트 하나로 고정(특성·도구·배분 1위 + 기술 상위 4개),
+- `--mode` 세트 선택. `top1` 포켓몬마다 가장 많이 쓰인 세트 하나로 고정(특성·도구·배분 1위 + 기술 상위 4개, 도구가 파티 내 중복이면 다음 순위 도구),
   `top2`/`top3` 상위 K개 안에서 추첨(기술은 상위 4+K개), `sample` 풀 전체 확률 추첨
 - `--features` 켤 기능. `default` / `all` / `none` / `default+trickroom-weather` / `a,b,c`
 
@@ -47,7 +47,7 @@ ohko, counter, endure, disable, semiinvuln. 기본값 = weather, hazards, protec
 | `pokesim/team.py` | `PokemonSet`, 실능치 계산, 파티 검증 |
 | `pokesim/pool.py` | `RosterPool`: 입국 풀에서 개체·파티 샘플링 (모드 top1/topK/sample) |
 | `pokesim/players.py` | `RandomPlayer`, `HeuristicPlayer`(기준선 AI), `HumanPlayer`(터미널 대전) |
-| `sets/roster_mc_top30.json` | **1차 학습 풀**: M-C 원본 사용률 상위 30종 + 메가 6종, 기술 상위 8개 |
+| `sets/roster_mc_top30.json` | **1차 학습 풀**: M-C 원본 사용률 상위 30종 + 메가 6종, 기술 상위 8개, 사용자가 X 표시한 도구 47종 제외 (`_excluded_items`) |
 | `sets/roster_mc_v1.json` | 이전 풀 (원본 66종 + 메가 20종, 기술 채용률 10% 이상) |
 | `tools/build_roster_from_smogon.py` | Smogon 통계 + 선택 엑셀 → 풀 JSON (`--top-n`, `--top-k`) |
 | `tools/validate_damage.py` | 데미지 공식을 @smogon/calc와 대조 검증 |
@@ -58,7 +58,7 @@ ohko, counter, endure, disable, semiinvuln. 기본값 = weather, hazards, protec
 
 풀 재생성:
 ```bash
-python tools/build_roster_from_smogon.py data_raw/smogon <선택결과.xlsx> sets/roster_mc_top30.json --top-n 30 --top-k 8
+python tools/build_roster_from_smogon.py data_raw/smogon <선택결과.xlsx> sets/roster_mc_top30.json --top-n 30 --top-k 8 --items-xlsx <도구선택.xlsx>
 ```
 
 ## 검증 (v0.2, top30 풀)
