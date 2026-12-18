@@ -97,14 +97,14 @@ def versus(ar, teams, foes, spec_a, spec_b, n, rng):
 
 def scramble(pool, team, rng):
     """일부러 나쁘게: 포켓몬은 그대로 두고 가장 덜 쓰는 기술과 도구를 쥐여 준다."""
-    out, used = [], set()
-    for g in team:
-        e = pool.data[g['key']]
-        items = [i for i in reversed(e['items']) if i not in used] or [g['item']]
-        legal = pool.legal_moves(e['moves'], items[0])
-        used.add(items[0])
-        out.append(dict(g, item=items[0], moves=legal[-4:]))
-    return pool.repair(out)
+    out, used = {}, set()
+    # 고를 수 있는 도구가 적은 포켓몬부터 정해야 도구가 겹치지 않는다
+    for k in sorted(range(6), key=lambda k: len(pool.data[team[k]['key']]['items'])):
+        g, e = team[k], pool.data[team[k]['key']]
+        item = next((i for i in reversed(e['items']) if i not in used), None)
+        used.add(item)
+        out[k] = dict(g, item=item, moves=pool.legal_moves(e['moves'], item)[-4:])
+    return [out[k] for k in range(6)]
 
 
 def tune_kit(ar, pool, team, foes, net, search, rng, log):
@@ -133,6 +133,7 @@ def main():
     ap.add_argument('--out', default=default_run_dir())
     ap.add_argument('--games', type=int, default=600, help='맞대결 한 쌍당 판 수')
     ap.add_argument('--skip-kit', action='store_true')
+    ap.add_argument('--only-kit', action='store_true', help='빌더 3번 검사만')
     a = ap.parse_args()
     run = os.path.join(a.out, a.run)
     with open(os.path.join(run, 'state.json'), encoding='utf-8') as f:
@@ -143,7 +144,7 @@ def main():
     nets[0] = None
     # 세대가 많으면 처음, 중간, 마지막만 비교
     gens = sorted({0, 1, G // 2, G}) if G > 4 else list(range(G + 1))
-    rep = open(os.path.join(run, '진단.txt'), 'w', encoding='utf-8')
+    rep = open(os.path.join(run, '진단.txt'), 'a' if a.only_kit else 'w', encoding='utf-8')
 
     def log(msg=''):
         print(msg, flush=True)
@@ -166,7 +167,10 @@ def main():
         res, data = ar.run(games)
         return float(np.mean([s for _, s, _ in res])), data
 
-    try:
+    pop = state['population']
+    top = [p['team'] for p in pop[:5]]
+
+    def fighter_and_teams():
         log('[파이터 1] 세대별 맞대결 (행이 열을 이긴 비율, 0세대 = 학습 전)')
         for i, g in enumerate(gens):
             for h in gens[:i]:
@@ -203,8 +207,6 @@ def main():
         log('[빌더 1] 처음 보는 상대 파티 60개와 대결')
         foes = [pool.random_team(rng) for _ in range(60)]
         ctrl = [pool.random_team(rng) for _ in range(40)]
-        pop = state['population']
-        top = [p['team'] for p in pop[:5]]
         if top:
             w = versus(ar, top, foes, sp(G), sp(G), 240, rng)
             c = versus(ar, ctrl, foes, sp(G), sp(G), 30, rng)
@@ -222,8 +224,11 @@ def main():
         order = np.argsort(-e)
         out.update(table_corr=r, table_top=float(real[order[:20]].mean()), table_bottom=float(real[order[-20:]].mean()))
         log(f'  상성표 예상과 실제 승률의 상관 {r:.2f}, 예상 상위 20개 실제 {out["table_top"]:.1%}, 하위 20개 {out["table_bottom"]:.1%}')
-        ar.close()
 
+    try:
+        if not a.only_kit:
+            fighter_and_teams()
+        ar.close()
         if not a.skip_kit and top:
             log('[빌더 3] 포켓몬은 고정하고 기술·도구만 바꿔 보기 (3단계 기능 시험)')
             p3 = SetPool(3, cfg.features)
@@ -242,7 +247,7 @@ def main():
                         nm = get_dex().name_move
                         log(f"      빠짐 {[nm(m) for m in old['moves'] if m not in new['moves']]} "
                             f"들어옴 {[nm(m) for m in new['moves'] if m not in old['moves']]}")
-        with open(os.path.join(run, 'diagnose.json'), 'w', encoding='utf-8') as f:
+        with open(os.path.join(run, 'diagnose_kit.json' if a.only_kit else 'diagnose.json'), 'w', encoding='utf-8') as f:
             json.dump(out, f, ensure_ascii=False, indent=1)
         log('끝')
     finally:
