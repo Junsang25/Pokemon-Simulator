@@ -1,0 +1,8566 @@
+{
+ "_note": "Smogon gen9championsbssregmc 1630+ 2026-09~2026-11 합산. 기술 채용률 10% 이상. 원본이 포함되면 메가도 포함(사용자 규칙, 2026-12-18).",
+ "primarina": {
+  "species": "primarina",
+  "weight": 0.34137,
+  "mega_only": false,
+  "abilities": {
+   "torrent": 0.9214,
+   "liquidvoice": 0.0786
+  },
+  "items": {
+   "sitrusberry": 0.5006,
+   "leftovers": 0.2657,
+   "chestoberry": 0.0648,
+   "mysticwater": 0.0598,
+   "focussash": 0.0302,
+   "airballoon": 0.0248
+  },
+  "moves": {
+   "moonblast": 0.9681,
+   "aquajet": 0.7156,
+   "sparklingaria": 0.7113,
+   "encore": 0.4712,
+   "calmmind": 0.3591,
+   "surf": 0.2065,
+   "flipturn": 0.1551
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 24,
+     "spe": 10
+    },
+    "p": 0.1606
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 20,
+     "spa": 14
+    },
+    "p": 0.1507
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spa": 7,
+     "spd": 9
+    },
+    "p": 0.15
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 28,
+     "def": 28,
+     "spe": 10
+    },
+    "p": 0.1436
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "def": 29,
+     "spa": 4,
+     "spd": 1
+    },
+    "p": 0.1306
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.0941
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spa": 32
+    },
+    "p": 0.0877
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spe": 2
+    },
+    "p": 0.0826
+   }
+  ]
+ },
+ "salamencemega": {
+  "species": "salamence",
+  "weight": 0.27299,
+  "mega_only": true,
+  "abilities": {
+   "intimidate": 1.0
+  },
+  "items": {
+   "salamencite": 1.0
+  },
+  "moves": {
+   "doubleedge": 0.8265,
+   "dragondance": 0.7383,
+   "earthquake": 0.7004,
+   "roost": 0.61,
+   "dracometeor": 0.2818,
+   "fireblast": 0.2267,
+   "flamethrower": 0.1293,
+   "substitute": 0.1112
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2869
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "atk": 16,
+     "spa": 18,
+     "spe": 32
+    },
+    "p": 0.1801
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 27,
+     "atk": 5,
+     "spd": 18,
+     "spe": 16
+    },
+    "p": 0.1353
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0963
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0948
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0766
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0655
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 18,
+     "atk": 15,
+     "def": 3,
+     "spe": 30
+    },
+    "p": 0.0644
+   }
+  ]
+ },
+ "garchomp": {
+  "species": "garchomp",
+  "weight": 0.26865,
+  "mega_only": false,
+  "abilities": {
+   "roughskin": 0.9874,
+   "sandveil": 0.0126
+  },
+  "items": {
+   "choicescarf": 0.3246,
+   "focussash": 0.2393,
+   "sitrusberry": 0.165,
+   "rockyhelmet": 0.1012,
+   "habanberry": 0.0642,
+   "lifeorb": 0.0331,
+   "chestoberry": 0.0309
+  },
+  "moves": {
+   "earthquake": 0.995,
+   "stealthrock": 0.659,
+   "dragontail": 0.4314,
+   "outrage": 0.3662,
+   "rocktomb": 0.3204,
+   "scaleshot": 0.2359,
+   "rockslide": 0.1746,
+   "spikes": 0.1734,
+   "poisonjab": 0.1519,
+   "swordsdance": 0.1282
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3542
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2661
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0951
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0748
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.071
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 19,
+     "spd": 10,
+     "spe": 5
+    },
+    "p": 0.0587
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 30,
+     "def": 8,
+     "spd": 7,
+     "spe": 21
+    },
+    "p": 0.0421
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0379
+   }
+  ]
+ },
+ "gholdengo": {
+  "species": "gholdengo",
+  "weight": 0.2603,
+  "mega_only": false,
+  "abilities": {
+   "goodasgold": 1.0
+  },
+  "items": {
+   "airballoon": 0.478,
+   "choicescarf": 0.1731,
+   "leftovers": 0.147,
+   "shucaberry": 0.0543,
+   "colburberry": 0.0332,
+   "lifeorb": 0.026
+  },
+  "moves": {
+   "shadowball": 0.9843,
+   "makeitrain": 0.9021,
+   "nastyplot": 0.7894,
+   "recover": 0.7053,
+   "thunderbolt": 0.2198,
+   "trick": 0.1403
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3207
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2316
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.1057
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0804
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 29,
+     "spa": 17,
+     "spe": 20
+    },
+    "p": 0.0739
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 27,
+     "spa": 22,
+     "spe": 17
+    },
+    "p": 0.0652
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0646
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 31,
+     "def": 13,
+     "spd": 12,
+     "spe": 10
+    },
+    "p": 0.0579
+   }
+  ]
+ },
+ "hippowdon": {
+  "species": "hippowdon",
+  "weight": 0.25287,
+  "mega_only": false,
+  "abilities": {
+   "sandstream": 0.9991
+  },
+  "items": {
+   "sitrusberry": 0.4768,
+   "rockyhelmet": 0.3031,
+   "leftovers": 0.2089
+  },
+  "moves": {
+   "earthquake": 0.99,
+   "yawn": 0.9613,
+   "stealthrock": 0.7429,
+   "slackoff": 0.6527,
+   "whirlwind": 0.3391,
+   "icefang": 0.1971
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 12,
+     "spd": 22
+    },
+    "p": 0.214
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1826
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 22,
+     "spd": 12
+    },
+    "p": 0.1735
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.1476
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 17,
+     "spd": 17
+    },
+    "p": 0.113
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0763
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 32
+    },
+    "p": 0.0497
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 12,
+     "spd": 22
+    },
+    "p": 0.0432
+   }
+  ]
+ },
+ "archaludon": {
+  "species": "archaludon",
+  "weight": 0.23812,
+  "mega_only": false,
+  "abilities": {
+   "stamina": 0.7237,
+   "sturdy": 0.2762
+  },
+  "items": {
+   "sitrusberry": 0.3546,
+   "leftovers": 0.1928,
+   "choicescarf": 0.0926,
+   "whiteherb": 0.0734,
+   "airballoon": 0.0613,
+   "dragonfang": 0.0454,
+   "scopelens": 0.0452,
+   "redcard": 0.0426,
+   "expertbelt": 0.0351
+  },
+  "moves": {
+   "dracometeor": 0.6559,
+   "thunderbolt": 0.5961,
+   "flashcannon": 0.5829,
+   "stealthrock": 0.5151,
+   "dragontail": 0.2294,
+   "electroshot": 0.2037,
+   "roar": 0.1934,
+   "aurasphere": 0.1931,
+   "dragonpulse": 0.1832,
+   "darkpulse": 0.1752
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3767
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1974
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 13,
+     "spd": 18,
+     "spe": 3
+    },
+    "p": 0.0852
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "spd": 31,
+     "spe": 3
+    },
+    "p": 0.0821
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0758
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "spd": 30,
+     "spe": 4
+    },
+    "p": 0.0671
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0666
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0492
+   }
+  ]
+ },
+ "golisopodmega": {
+  "species": "golisopod",
+  "weight": 0.20528,
+  "mega_only": true,
+  "abilities": {
+   "emergencyexit": 1.0
+  },
+  "items": {
+   "golisopite": 1.0
+  },
+  "moves": {
+   "suckerpunch": 0.6408,
+   "leechlife": 0.6068,
+   "ironhead": 0.5284,
+   "swordsdance": 0.4796,
+   "closecombat": 0.3757,
+   "firstimpression": 0.339,
+   "drillrun": 0.306,
+   "uturn": 0.274,
+   "aquajet": 0.2021
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.4735
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "spe": 3
+    },
+    "p": 0.1016
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "spd": 3
+    },
+    "p": 0.0946
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 25,
+     "atk": 32,
+     "spd": 9
+    },
+    "p": 0.0737
+   },
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "def": 1,
+     "spd": 2
+    },
+    "p": 0.0679
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0645
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0629
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 20,
+     "spd": 2,
+     "spe": 13
+    },
+    "p": 0.0613
+   }
+  ]
+ },
+ "mimikyu": {
+  "species": "mimikyu",
+  "weight": 0.18567,
+  "mega_only": false,
+  "abilities": {
+   "disguise": 1.0
+  },
+  "items": {
+   "lifeorb": 0.8884,
+   "rockyhelmet": 0.026
+  },
+  "moves": {
+   "playrough": 0.9927,
+   "shadowsneak": 0.9729,
+   "swordsdance": 0.8065,
+   "shadowclaw": 0.5577,
+   "curse": 0.2227,
+   "woodhammer": 0.1941,
+   "trickroom": 0.1219
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3255
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.2082
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1341
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 11,
+     "atk": 32,
+     "def": 16,
+     "spe": 7
+    },
+    "p": 0.1219
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0913
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 15,
+     "atk": 30,
+     "def": 6,
+     "spe": 15
+    },
+    "p": 0.0454
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 29,
+     "atk": 30,
+     "def": 5,
+     "spe": 2
+    },
+    "p": 0.0422
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0314
+   }
+  ]
+ },
+ "corviknight": {
+  "species": "corviknight",
+  "weight": 0.13722,
+  "mega_only": false,
+  "abilities": {
+   "pressure": 0.7786,
+   "mirrorarmor": 0.2171
+  },
+  "items": {
+   "rockyhelmet": 0.6714,
+   "leftovers": 0.2443,
+   "sitrusberry": 0.0613
+  },
+  "moves": {
+   "roost": 0.993,
+   "uturn": 0.7031,
+   "irondefense": 0.5922,
+   "bodypress": 0.5637,
+   "bravebird": 0.3605,
+   "defog": 0.2137,
+   "ironhead": 0.1832,
+   "bulkup": 0.1422
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3345
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1725
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 28,
+     "spe": 6
+    },
+    "p": 0.1272
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 27,
+     "spe": 7
+    },
+    "p": 0.0857
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0761
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 5,
+     "spd": 29
+    },
+    "p": 0.0708
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 1,
+     "spd": 32,
+     "spe": 1
+    },
+    "p": 0.0687
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 25,
+     "spd": 9
+    },
+    "p": 0.0644
+   }
+  ]
+ },
+ "basculegion": {
+  "species": "basculegion",
+  "weight": 0.13303,
+  "mega_only": false,
+  "abilities": {
+   "adaptability": 0.9508,
+   "swiftswim": 0.0467
+  },
+  "items": {
+   "choicescarf": 0.6597,
+   "spelltag": 0.0916,
+   "mysticwater": 0.09,
+   "lifeorb": 0.0836,
+   "focussash": 0.0514
+  },
+  "moves": {
+   "lastrespects": 0.9843,
+   "wavecrash": 0.9581,
+   "aquajet": 0.8889,
+   "flipturn": 0.7358,
+   "agility": 0.1493
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.5157
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.184
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1638
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "def": 32
+    },
+    "p": 0.0422
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 13,
+     "spd": 3,
+     "spe": 18
+    },
+    "p": 0.0307
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0217
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 32,
+     "def": 30
+    },
+    "p": 0.0217
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 8,
+     "atk": 32,
+     "def": 18,
+     "spd": 5,
+     "spe": 3
+    },
+    "p": 0.0202
+   }
+  ]
+ },
+ "meowscarada": {
+  "species": "meowscarada",
+  "weight": 0.12148,
+  "mega_only": false,
+  "abilities": {
+   "protean": 0.7754,
+   "overgrow": 0.2246
+  },
+  "items": {
+   "choicescarf": 0.4889,
+   "focussash": 0.3901,
+   "lifeorb": 0.1055
+  },
+  "moves": {
+   "flowertrick": 0.8256,
+   "tripleaxel": 0.7836,
+   "knockoff": 0.7607,
+   "uturn": 0.4766,
+   "suckerpunch": 0.2503,
+   "toxicspikes": 0.2008,
+   "leechseed": 0.1334,
+   "taunt": 0.1134
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.5656
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2603
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0569
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.032
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0269
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 1,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0213
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 3,
+     "spe": 30
+    },
+    "p": 0.0185
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0185
+   }
+  ]
+ },
+ "garchompmegaz": {
+  "species": "garchomp",
+  "weight": 0.11275,
+  "mega_only": true,
+  "abilities": {
+   "sandveil": 1.0
+  },
+  "items": {
+   "garchompitez": 1.0
+  },
+  "moves": {
+   "dracometeor": 0.753,
+   "flamethrower": 0.676,
+   "earthpower": 0.4541,
+   "powergem": 0.3426,
+   "dragonpulse": 0.2788,
+   "earthquake": 0.2725,
+   "poisonjab": 0.2523,
+   "fireblast": 0.2428,
+   "stealthrock": 0.2279,
+   "substitute": 0.2047
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.5073
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1453
+   },
+   {
+    "nature": "naughty",
+    "points": {
+     "atk": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.1008
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0947
+   },
+   {
+    "nature": "hasty",
+    "points": {
+     "hp": 28,
+     "atk": 23,
+     "spe": 15
+    },
+    "p": 0.0504
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0428
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0316
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "atk": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.027
+   }
+  ]
+ },
+ "rillaboom": {
+  "species": "rillaboom",
+  "weight": 0.10751,
+  "mega_only": false,
+  "abilities": {
+   "grassysurge": 0.995
+  },
+  "items": {
+   "miracleseed": 0.3818,
+   "lifeorb": 0.3094,
+   "leftovers": 0.0899,
+   "terrainextender": 0.0745,
+   "grassyseed": 0.0347,
+   "focussash": 0.0266,
+   "lumberry": 0.0239
+  },
+  "moves": {
+   "grassyglide": 0.9785,
+   "uturn": 0.7613,
+   "highhorsepower": 0.5888,
+   "woodhammer": 0.5102,
+   "knockoff": 0.3758,
+   "drumbeating": 0.3492,
+   "swordsdance": 0.1094
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.3189
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1505
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.1383
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1064
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 30,
+     "def": 1,
+     "spe": 3
+    },
+    "p": 0.104
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 1,
+     "spd": 1
+    },
+    "p": 0.0642
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0641
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 18,
+     "spd": 16
+    },
+    "p": 0.0536
+   }
+  ]
+ },
+ "metagrossmega": {
+  "species": "metagross",
+  "weight": 0.10645,
+  "mega_only": true,
+  "abilities": {
+   "clearbody": 1.0
+  },
+  "items": {
+   "metagrossite": 1.0
+  },
+  "moves": {
+   "bulletpunch": 0.8182,
+   "psychicfangs": 0.7263,
+   "icepunch": 0.6993,
+   "earthquake": 0.5993,
+   "thunderpunch": 0.3606,
+   "bodypress": 0.208,
+   "irondefense": 0.2071,
+   "ironhead": 0.1059
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3384
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 26,
+     "atk": 32,
+     "spe": 8
+    },
+    "p": 0.1555
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 26,
+     "atk": 12,
+     "spe": 28
+    },
+    "p": 0.097
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 10,
+     "atk": 25,
+     "spa": 8,
+     "spe": 23
+    },
+    "p": 0.0926
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 8,
+     "atk": 32,
+     "spe": 26
+    },
+    "p": 0.0814
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 16,
+     "atk": 25,
+     "spe": 25
+    },
+    "p": 0.0801
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0777
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 30,
+     "atk": 32,
+     "spe": 4
+    },
+    "p": 0.0774
+   }
+  ]
+ },
+ "baxcalibur": {
+  "species": "baxcalibur",
+  "weight": 0.10293,
+  "mega_only": false,
+  "abilities": {
+   "thermalexchange": 0.9986
+  },
+  "items": {
+   "focussash": 0.5886,
+   "lifeorb": 0.3044,
+   "lumberry": 0.0395,
+   "choicescarf": 0.0216
+  },
+  "moves": {
+   "earthquake": 0.9666,
+   "iceshard": 0.9427,
+   "glaiverush": 0.8779,
+   "iciclecrash": 0.5088,
+   "dragondance": 0.3014,
+   "swordsdance": 0.2452
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3111
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.2386
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2262
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1177
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.04
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0291
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 17,
+     "atk": 32,
+     "spe": 17
+    },
+    "p": 0.0214
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.016
+   }
+  ]
+ },
+ "aegislash": {
+  "species": "aegislash",
+  "weight": 0.10034,
+  "mega_only": false,
+  "abilities": {
+   "stancechange": 1.0
+  },
+  "items": {
+   "leftovers": 0.3624,
+   "focussash": 0.3031,
+   "spelltag": 0.217,
+   "lifeorb": 0.0567,
+   "airballoon": 0.025
+  },
+  "moves": {
+   "shadowsneak": 0.9718,
+   "poltergeist": 0.6751,
+   "swordsdance": 0.6743,
+   "kingsshield": 0.6289,
+   "closecombat": 0.359,
+   "sacredsword": 0.2869,
+   "shadowball": 0.1954
+  },
+  "spreads": [
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.2556
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2452
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.1221
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spa": 32
+    },
+    "p": 0.1172
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.0879
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0817
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.049
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "def": 1,
+     "spa": 32,
+     "spd": 1
+    },
+    "p": 0.0412
+   }
+  ]
+ },
+ "indeedee": {
+  "species": "indeedee",
+  "weight": 0.09672,
+  "mega_only": false,
+  "abilities": {
+   "psychicsurge": 0.9967
+  },
+  "items": {
+   "terrainextender": 0.4446,
+   "choicescarf": 0.3287,
+   "focussash": 0.2107
+  },
+  "moves": {
+   "expandingforce": 0.9983,
+   "mysticalfire": 0.9307,
+   "encore": 0.6692,
+   "dazzlinggleam": 0.4113,
+   "healingwish": 0.3439,
+   "trick": 0.2954
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.6047
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1364
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1076
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0491
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 8,
+     "spa": 30,
+     "spd": 1,
+     "spe": 27
+    },
+    "p": 0.0343
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 8,
+     "spa": 32,
+     "spe": 26
+    },
+    "p": 0.0243
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0237
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 8,
+     "spa": 32,
+     "spe": 25
+    },
+    "p": 0.02
+   }
+  ]
+ },
+ "floettemega": {
+  "species": "floetteeternal",
+  "weight": 0.08717,
+  "mega_only": true,
+  "abilities": {
+   "flowerveil": 1.0
+  },
+  "items": {
+   "floettite": 1.0
+  },
+  "moves": {
+   "moonblast": 0.9761,
+   "calmmind": 0.9541,
+   "synthesis": 0.6028,
+   "drainingkiss": 0.5545,
+   "lightofruin": 0.2469,
+   "psychic": 0.2183,
+   "charm": 0.1972,
+   "substitute": 0.1565
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2337
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 11,
+     "spa": 5,
+     "spe": 18
+    },
+    "p": 0.145
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 26,
+     "def": 7,
+     "spa": 1,
+     "spe": 32
+    },
+    "p": 0.1441
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.1134
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 24,
+     "def": 10,
+     "spe": 32
+    },
+    "p": 0.0942
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 22,
+     "def": 11,
+     "spa": 1,
+     "spe": 32
+    },
+    "p": 0.0919
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 26,
+     "spa": 5,
+     "spe": 3
+    },
+    "p": 0.0894
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 24,
+     "def": 10,
+     "spe": 32
+    },
+    "p": 0.0882
+   }
+  ]
+ },
+ "dragonitemega": {
+  "species": "dragonite",
+  "weight": 0.08345,
+  "mega_only": true,
+  "abilities": {
+   "innerfocus": 1.0
+  },
+  "items": {
+   "dragoninite": 1.0
+  },
+  "moves": {
+   "flamethrower": 0.923,
+   "thunderbolt": 0.7664,
+   "dragonpulse": 0.5623,
+   "extremespeed": 0.498,
+   "roost": 0.4524,
+   "dracometeor": 0.4102,
+   "haze": 0.1215,
+   "airslash": 0.1041
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3446
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2288
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1219
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 9,
+     "spa": 25,
+     "spe": 32
+    },
+    "p": 0.1046
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 31,
+     "def": 5,
+     "spa": 22,
+     "spd": 7,
+     "spe": 1
+    },
+    "p": 0.082
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 19,
+     "spa": 15,
+     "spe": 32
+    },
+    "p": 0.042
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "atk": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0391
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.037
+   }
+  ]
+ },
+ "glimmora": {
+  "species": "glimmora",
+  "weight": 0.08301,
+  "mega_only": false,
+  "abilities": {
+   "toxicdebris": 0.9729,
+   "corrosion": 0.0271
+  },
+  "items": {
+   "focussash": 0.7418,
+   "airballoon": 0.1289,
+   "choicescarf": 0.0756,
+   "redcard": 0.0269
+  },
+  "moves": {
+   "powergem": 0.7896,
+   "stealthrock": 0.6342,
+   "earthpower": 0.5954,
+   "sludgewave": 0.424,
+   "energyball": 0.3552,
+   "sludgebomb": 0.3502,
+   "mudshot": 0.3095,
+   "mortalspin": 0.2201,
+   "dazzlinggleam": 0.1114
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2415
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2389
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.166
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1352
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0925
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0464
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0415
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0379
+   }
+  ]
+ },
+ "ninetalesalola": {
+  "species": "ninetalesalola",
+  "weight": 0.07671,
+  "mega_only": false,
+  "abilities": {
+   "snowwarning": 0.9978
+  },
+  "items": {
+   "lightclay": 0.9557
+  },
+  "moves": {
+   "auroraveil": 0.9832,
+   "encore": 0.8677,
+   "freezedry": 0.8398,
+   "moonblast": 0.6811,
+   "blizzard": 0.3552
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.5768
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1028
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 27,
+     "def": 7,
+     "spe": 32
+    },
+    "p": 0.0881
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 31,
+     "spa": 3,
+     "spe": 32
+    },
+    "p": 0.0711
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 1,
+     "spe": 1
+    },
+    "p": 0.0513
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0504
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0361
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0236
+   }
+  ]
+ },
+ "sneasler": {
+  "species": "sneasler",
+  "weight": 0.07346,
+  "mega_only": false,
+  "abilities": {
+   "unburden": 0.8951,
+   "poisontouch": 0.0976
+  },
+  "items": {
+   "psychicseed": 0.3349,
+   "airballoon": 0.1962,
+   "normalgem": 0.1835,
+   "grassyseed": 0.0852,
+   "focussash": 0.0705,
+   "whiteherb": 0.0562,
+   "lifeorb": 0.0304
+  },
+  "moves": {
+   "closecombat": 0.9857,
+   "direclaw": 0.9554,
+   "swordsdance": 0.6652,
+   "throatchop": 0.4174,
+   "fakeout": 0.3075,
+   "firepunch": 0.223,
+   "acrobatics": 0.1154
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.456
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0978
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0903
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 14,
+     "atk": 10,
+     "def": 29,
+     "spe": 13
+    },
+    "p": 0.0852
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 28,
+     "atk": 32,
+     "def": 1,
+     "spe": 5
+    },
+    "p": 0.0722
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 26,
+     "atk": 32,
+     "spe": 8
+    },
+    "p": 0.072
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0678
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 16,
+     "atk": 10,
+     "def": 27,
+     "spe": 13
+    },
+    "p": 0.0586
+   }
+  ]
+ },
+ "samurotthisui": {
+  "species": "samurotthisui",
+  "weight": 0.07286,
+  "mega_only": false,
+  "abilities": {
+   "sharpness": 0.998
+  },
+  "items": {
+   "focussash": 0.5383,
+   "sitrusberry": 0.1159,
+   "blackglasses": 0.0998,
+   "lumberry": 0.0953,
+   "choicescarf": 0.0717,
+   "leftovers": 0.06
+  },
+  "moves": {
+   "ceaselessedge": 0.9947,
+   "sacredsword": 0.7875,
+   "encore": 0.6886,
+   "suckerpunch": 0.4833,
+   "aquajet": 0.4314,
+   "aquacutter": 0.1573,
+   "icebeam": 0.1057
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.6064
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1249
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 18,
+     "atk": 32,
+     "def": 2,
+     "spd": 6,
+     "spe": 8
+    },
+    "p": 0.0659
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 31,
+     "def": 31,
+     "spe": 4
+    },
+    "p": 0.0509
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 22,
+     "atk": 32,
+     "spe": 12
+    },
+    "p": 0.0418
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 28,
+     "atk": 1,
+     "def": 4,
+     "spd": 25,
+     "spe": 8
+    },
+    "p": 0.0407
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 26,
+     "atk": 2,
+     "def": 30,
+     "spe": 8
+    },
+    "p": 0.0405
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 24,
+     "spe": 8
+    },
+    "p": 0.029
+   }
+  ]
+ },
+ "kingambit": {
+  "species": "kingambit",
+  "weight": 0.07275,
+  "mega_only": false,
+  "abilities": {
+   "supremeoverlord": 0.7299,
+   "defiant": 0.2671
+  },
+  "items": {
+   "blackglasses": 0.4304,
+   "focussash": 0.154,
+   "lumberry": 0.1217,
+   "chopleberry": 0.0773,
+   "lifeorb": 0.0532,
+   "rockyhelmet": 0.0478,
+   "airballoon": 0.0467,
+   "leftovers": 0.0305
+  },
+  "moves": {
+   "suckerpunch": 0.9864,
+   "kowtowcleave": 0.9763,
+   "ironhead": 0.7979,
+   "swordsdance": 0.6037,
+   "metalburst": 0.1558,
+   "guillotine": 0.1556,
+   "lowkick": 0.1316,
+   "brickbreak": 0.1213
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.344
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.2148
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.1426
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0967
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0598
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0592
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 10,
+     "atk": 32,
+     "spe": 24
+    },
+    "p": 0.0442
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 8,
+     "atk": 32,
+     "spe": 26
+    },
+    "p": 0.0388
+   }
+  ]
+ },
+ "cinderace": {
+  "species": "cinderace",
+  "weight": 0.05992,
+  "mega_only": false,
+  "abilities": {
+   "libero": 0.9892,
+   "blaze": 0.0108
+  },
+  "items": {
+   "widelens": 0.3029,
+   "choicescarf": 0.2958,
+   "lifeorb": 0.2135,
+   "focussash": 0.1285
+  },
+  "moves": {
+   "pyroball": 0.9921,
+   "highjumpkick": 0.9203,
+   "gunkshot": 0.8672,
+   "suckerpunch": 0.5668,
+   "uturn": 0.4071
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.4053
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3405
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "def": 1,
+     "spe": 31
+    },
+    "p": 0.1034
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0556
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 20,
+     "atk": 22,
+     "spe": 24
+    },
+    "p": 0.0375
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 31,
+     "def": 3,
+     "spe": 32
+    },
+    "p": 0.0236
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 20,
+     "atk": 23,
+     "def": 4,
+     "spe": 19
+    },
+    "p": 0.0179
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0162
+   }
+  ]
+ },
+ "umbreon": {
+  "species": "umbreon",
+  "weight": 0.05677,
+  "mega_only": false,
+  "abilities": {
+   "innerfocus": 0.7342,
+   "synchronize": 0.2658
+  },
+  "items": {
+   "leftovers": 0.9578
+  },
+  "moves": {
+   "foulplay": 0.9844,
+   "wish": 0.8634,
+   "protect": 0.8395,
+   "yawn": 0.7974,
+   "toxic": 0.1844,
+   "moonlight": 0.1341
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.4817
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1581
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.14
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.0727
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 1
+    },
+    "p": 0.0424
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 31,
+     "def": 31,
+     "spe": 4
+    },
+    "p": 0.0419
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spd": 16
+    },
+    "p": 0.0333
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 31,
+     "spe": 3
+    },
+    "p": 0.0299
+   }
+  ]
+ },
+ "gengarmega": {
+  "species": "gengar",
+  "weight": 0.05523,
+  "mega_only": true,
+  "abilities": {
+   "cursedbody": 1.0
+  },
+  "items": {
+   "gengarite": 1.0
+  },
+  "moves": {
+   "shadowball": 0.9104,
+   "sludgewave": 0.6563,
+   "icywind": 0.4979,
+   "protect": 0.4501,
+   "perishsong": 0.2795,
+   "destinybond": 0.278,
+   "nastyplot": 0.2307,
+   "sludgebomb": 0.1596,
+   "energyball": 0.1239
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3091
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 16,
+     "def": 2,
+     "spa": 16,
+     "spe": 32
+    },
+    "p": 0.1376
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 14,
+     "spa": 20,
+     "spe": 32
+    },
+    "p": 0.1291
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 24,
+     "spa": 10,
+     "spe": 32
+    },
+    "p": 0.119
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 16,
+     "spa": 24,
+     "spe": 26
+    },
+    "p": 0.1124
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 10,
+     "def": 1,
+     "spa": 22,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0728
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 10,
+     "def": 1,
+     "spa": 23,
+     "spe": 32
+    },
+    "p": 0.0651
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 29,
+     "spa": 5,
+     "spe": 32
+    },
+    "p": 0.055
+   }
+  ]
+ },
+ "baxcaliburmega": {
+  "species": "baxcalibur",
+  "weight": 0.05138,
+  "mega_only": true,
+  "abilities": {
+   "thermalexchange": 1.0
+  },
+  "items": {
+   "baxcalibrite": 1.0
+  },
+  "moves": {
+   "earthquake": 0.8861,
+   "iceshard": 0.8266,
+   "glaiverush": 0.7447,
+   "dragondance": 0.4468,
+   "iciclecrash": 0.4334,
+   "swordsdance": 0.376,
+   "iciclespear": 0.1227
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3499
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1658
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1276
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.0973
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 17,
+     "atk": 32,
+     "spe": 17
+    },
+    "p": 0.0847
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0608
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0599
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0541
+   }
+  ]
+ },
+ "pawmot": {
+  "species": "pawmot",
+  "weight": 0.05103,
+  "mega_only": false,
+  "abilities": {
+   "ironfist": 0.8474,
+   "voltabsorb": 0.1189,
+   "naturalcure": 0.0338
+  },
+  "items": {
+   "focussash": 0.8682,
+   "lifeorb": 0.0553,
+   "leppaberry": 0.0344
+  },
+  "moves": {
+   "doubleshock": 0.9083,
+   "revivalblessing": 0.9018,
+   "closecombat": 0.7548,
+   "icepunch": 0.5971,
+   "machpunch": 0.3787,
+   "nuzzle": 0.1824,
+   "encore": 0.1023
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.85
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0418
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0407
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0287
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spe": 32
+    },
+    "p": 0.0169
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.008
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0071
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0068
+   }
+  ]
+ },
+ "blazikenmega": {
+  "species": "blaziken",
+  "weight": 0.04993,
+  "mega_only": true,
+  "abilities": {
+   "blaze": 1.0
+  },
+  "items": {
+   "blazikenite": 1.0
+  },
+  "moves": {
+   "flareblitz": 0.9377,
+   "closecombat": 0.8774,
+   "thunderpunch": 0.6335,
+   "swordsdance": 0.4861,
+   "detect": 0.3252,
+   "protect": 0.296,
+   "highjumpkick": 0.109
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.7803
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0869
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 16,
+     "atk": 32,
+     "spe": 18
+    },
+    "p": 0.0393
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 32,
+     "spe": 30
+    },
+    "p": 0.0228
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0205
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 31,
+     "spe": 31
+    },
+    "p": 0.0202
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0161
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.014
+   }
+  ]
+ },
+ "pelipper": {
+  "species": "pelipper",
+  "weight": 0.0493,
+  "mega_only": false,
+  "abilities": {
+   "drizzle": 0.9967
+  },
+  "items": {
+   "damprock": 0.601,
+   "focussash": 0.2031,
+   "ejectbutton": 0.0817,
+   "choicescarf": 0.0503,
+   "sitrusberry": 0.0301
+  },
+  "moves": {
+   "uturn": 0.9366,
+   "hurricane": 0.9352,
+   "icebeam": 0.6599,
+   "surf": 0.4983,
+   "weatherball": 0.4328,
+   "roost": 0.2217,
+   "tailwind": 0.1799
+  },
+  "spreads": [
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "def": 1,
+     "spa": 32,
+     "spd": 1
+    },
+    "p": 0.2136
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.1738
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "def": 10,
+     "spa": 16,
+     "spd": 8
+    },
+    "p": 0.1535
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.1315
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 16,
+     "spd": 18
+    },
+    "p": 0.1082
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1033
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0693
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 23,
+     "spd": 11
+    },
+    "p": 0.0469
+   }
+  ]
+ },
+ "volcarona": {
+  "species": "volcarona",
+  "weight": 0.04845,
+  "mega_only": false,
+  "abilities": {
+   "flamebody": 0.8081,
+   "swarm": 0.1919
+  },
+  "items": {
+   "sitrusberry": 0.3028,
+   "lumberry": 0.1574,
+   "focussash": 0.1301,
+   "choicescarf": 0.0915,
+   "leftovers": 0.0915,
+   "lifeorb": 0.0754,
+   "rockyhelmet": 0.029,
+   "charcoal": 0.0255,
+   "grassyseed": 0.0254,
+   "passhoberry": 0.0241
+  },
+  "moves": {
+   "quiverdance": 0.8853,
+   "fierydance": 0.7742,
+   "bugbuzz": 0.618,
+   "gigadrain": 0.5859,
+   "morningsun": 0.3923,
+   "psychic": 0.1834,
+   "flamethrower": 0.1499,
+   "overheat": 0.131
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2959
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2561
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "def": 12,
+     "spa": 15,
+     "spe": 7
+    },
+    "p": 0.0876
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0856
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.0827
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0743
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.0692
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 1,
+     "spd": 1
+    },
+    "p": 0.0485
+   }
+  ]
+ },
+ "grimmsnarl": {
+  "species": "grimmsnarl",
+  "weight": 0.04674,
+  "mega_only": false,
+  "abilities": {
+   "prankster": 0.9967
+  },
+  "items": {
+   "lightclay": 0.9437
+  },
+  "moves": {
+   "reflect": 0.9642,
+   "lightscreen": 0.9524,
+   "partingshot": 0.8135,
+   "spiritbreak": 0.5701,
+   "foulplay": 0.3562,
+   "taunt": 0.2278
+  },
+  "spreads": [
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spd": 15,
+     "spe": 1
+    },
+    "p": 0.1857
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 31,
+     "def": 24,
+     "spd": 10,
+     "spe": 1
+    },
+    "p": 0.1806
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spd": 32
+    },
+    "p": 0.1253
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 15,
+     "spd": 19
+    },
+    "p": 0.1065
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 31,
+     "def": 19,
+     "spd": 15,
+     "spe": 1
+    },
+    "p": 0.1054
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 31,
+     "def": 32,
+     "spd": 3
+    },
+    "p": 0.1039
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 19,
+     "spd": 15
+    },
+    "p": 0.1038
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 31,
+     "def": 18,
+     "spd": 15,
+     "spe": 1
+    },
+    "p": 0.0887
+   }
+  ]
+ },
+ "gyaradosmega": {
+  "species": "gyarados",
+  "weight": 0.04405,
+  "mega_only": true,
+  "abilities": {
+   "intimidate": 1.0
+  },
+  "items": {
+   "gyaradosite": 1.0
+  },
+  "moves": {
+   "dragondance": 0.9745,
+   "earthquake": 0.9079,
+   "icefang": 0.6779,
+   "waterfall": 0.598,
+   "taunt": 0.2957,
+   "powerwhip": 0.2541,
+   "crunch": 0.1889
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2574
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2265
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.1362
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 8,
+     "atk": 32,
+     "spe": 26
+    },
+    "p": 0.1356
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.106
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 9,
+     "atk": 25,
+     "spe": 32
+    },
+    "p": 0.0722
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 9,
+     "atk": 25,
+     "def": 3,
+     "spe": 29
+    },
+    "p": 0.0382
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.028
+   }
+  ]
+ },
+ "toxapex": {
+  "species": "toxapex",
+  "weight": 0.04324,
+  "mega_only": false,
+  "abilities": {
+   "regenerator": 0.9898,
+   "merciless": 0.0102
+  },
+  "items": {
+   "leftovers": 0.5731,
+   "sitrusberry": 0.1884,
+   "rockyhelmet": 0.111,
+   "shucaberry": 0.0324,
+   "airballoon": 0.0247
+  },
+  "moves": {
+   "recover": 0.9781,
+   "toxic": 0.8815,
+   "haze": 0.8184,
+   "infestation": 0.6214,
+   "toxicspikes": 0.2091,
+   "liquidation": 0.1443,
+   "banefulbunker": 0.143
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 10,
+     "spd": 24
+    },
+    "p": 0.3058
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1412
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 14,
+     "spd": 20
+    },
+    "p": 0.1376
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.1115
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 6,
+     "spd": 28
+    },
+    "p": 0.111
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0758
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 6,
+     "spd": 28
+    },
+    "p": 0.0597
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.0573
+   }
+  ]
+ },
+ "hydreigon": {
+  "species": "hydreigon",
+  "weight": 0.03959,
+  "mega_only": false,
+  "abilities": {
+   "levitate": 1.0
+  },
+  "items": {
+   "choicescarf": 0.8574,
+   "lumberry": 0.0642,
+   "focussash": 0.0231
+  },
+  "moves": {
+   "darkpulse": 0.9949,
+   "dracometeor": 0.9662,
+   "uturn": 0.6926,
+   "flamethrower": 0.5808,
+   "fireblast": 0.2434
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.6458
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2516
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0244
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0224
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "def": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0159
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0155
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0125
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.012
+   }
+  ]
+ },
+ "ceruledge": {
+  "species": "ceruledge",
+  "weight": 0.03918,
+  "mega_only": false,
+  "abilities": {
+   "weakarmor": 0.5317,
+   "flashfire": 0.4683
+  },
+  "items": {
+   "focussash": 0.4925,
+   "lifeorb": 0.1822,
+   "spelltag": 0.1362,
+   "shucaberry": 0.076,
+   "leftovers": 0.0269,
+   "airballoon": 0.022
+  },
+  "moves": {
+   "bitterblade": 0.9167,
+   "shadowsneak": 0.9112,
+   "poltergeist": 0.8737,
+   "swordsdance": 0.8362,
+   "closecombat": 0.274
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.175
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1555
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.1482
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 25,
+     "atk": 32,
+     "spe": 8
+    },
+    "p": 0.1127
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1125
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.1057
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0986
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 29,
+     "atk": 25,
+     "spe": 11
+    },
+    "p": 0.0919
+   }
+  ]
+ },
+ "rotomwash": {
+  "species": "rotomwash",
+  "weight": 0.03762,
+  "mega_only": false,
+  "abilities": {
+   "levitate": 1.0
+  },
+  "items": {
+   "sitrusberry": 0.4011,
+   "leftovers": 0.3301,
+   "choicescarf": 0.1335,
+   "rockyhelmet": 0.0515
+  },
+  "moves": {
+   "hydropump": 0.9822,
+   "voltswitch": 0.8542,
+   "willowisp": 0.7684,
+   "painsplit": 0.4445,
+   "thunderbolt": 0.3839,
+   "trick": 0.1243
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3303
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2135
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.1111
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.0923
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.083
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spe": 2
+    },
+    "p": 0.068
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0558
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 27,
+     "spe": 7
+    },
+    "p": 0.046
+   }
+  ]
+ },
+ "tyranitar": {
+  "species": "tyranitar",
+  "weight": 0.03473,
+  "mega_only": false,
+  "abilities": {
+   "sandstream": 0.9999
+  },
+  "items": {
+   "smoothrock": 0.4047,
+   "chestoberry": 0.269,
+   "shucaberry": 0.0836,
+   "scopelens": 0.068,
+   "airballoon": 0.0488,
+   "sitrusberry": 0.026,
+   "expertbelt": 0.0236,
+   "chopleberry": 0.0208
+  },
+  "moves": {
+   "stealthrock": 0.7742,
+   "icebeam": 0.4417,
+   "stoneedge": 0.4182,
+   "rocktomb": 0.4171,
+   "roar": 0.3397,
+   "rest": 0.2716,
+   "taunt": 0.2562,
+   "knockoff": 0.1743,
+   "earthquake": 0.1424,
+   "icepunch": 0.1257,
+   "flamethrower": 0.1221,
+   "dragondance": 0.1068
+  },
+  "spreads": [
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 32,
+     "atk": 9,
+     "def": 8,
+     "spd": 17
+    },
+    "p": 0.4208
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 8,
+     "spa": 4,
+     "spe": 22
+    },
+    "p": 0.1223
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 26,
+     "def": 1,
+     "spa": 7,
+     "spe": 32
+    },
+    "p": 0.101
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 16,
+     "atk": 7,
+     "def": 6,
+     "spd": 5,
+     "spe": 32
+    },
+    "p": 0.0833
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 26,
+     "def": 1,
+     "spa": 23,
+     "spe": 16
+    },
+    "p": 0.0749
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 20,
+     "def": 14,
+     "spe": 32
+    },
+    "p": 0.0744
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "spd": 7,
+     "spe": 27
+    },
+    "p": 0.0741
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 12,
+     "atk": 22,
+     "spe": 32
+    },
+    "p": 0.0492
+   }
+  ]
+ },
+ "dragonite": {
+  "species": "dragonite",
+  "weight": 0.03393,
+  "mega_only": false,
+  "abilities": {
+   "multiscale": 0.995
+  },
+  "items": {
+   "rockyhelmet": 0.5881,
+   "expertbelt": 0.135,
+   "leftovers": 0.1085,
+   "lumberry": 0.0653,
+   "lifeorb": 0.0401
+  },
+  "moves": {
+   "earthquake": 0.9162,
+   "extremespeed": 0.8091,
+   "roost": 0.7002,
+   "dragontail": 0.4841,
+   "icespinner": 0.2358,
+   "dragondance": 0.2059,
+   "thunderpunch": 0.1541
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "def": 1,
+     "spd": 2
+    },
+    "p": 0.3001
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "def": 1,
+     "spd": 1,
+     "spe": 1
+    },
+    "p": 0.2335
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "spe": 3
+    },
+    "p": 0.1094
+   },
+   {
+    "nature": "naughty",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spa": 10,
+     "spe": 23
+    },
+    "p": 0.0837
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.081
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 25,
+     "atk": 26,
+     "spe": 15
+    },
+    "p": 0.0709
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0652
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 26,
+     "spe": 9
+    },
+    "p": 0.0562
+   }
+  ]
+ },
+ "greninja": {
+  "species": "greninja",
+  "weight": 0.03182,
+  "mega_only": false,
+  "abilities": {
+   "protean": 0.6629,
+   "torrent": 0.3371
+  },
+  "items": {
+   "focussash": 0.7497,
+   "choicescarf": 0.1092,
+   "lifeorb": 0.1056,
+   "expertbelt": 0.024
+  },
+  "moves": {
+   "darkpulse": 0.8172,
+   "icebeam": 0.7645,
+   "sludgewave": 0.7167,
+   "watershuriken": 0.4099,
+   "surf": 0.3836,
+   "counter": 0.2169,
+   "toxicspikes": 0.1176
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.4088
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3134
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0857
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0746
+   },
+   {
+    "nature": "rash",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0412
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.039
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0202
+   },
+   {
+    "nature": "mild",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0171
+   }
+  ]
+ },
+ "swampertmega": {
+  "species": "swampert",
+  "weight": 0.03112,
+  "mega_only": true,
+  "abilities": {
+   "torrent": 1.0
+  },
+  "items": {
+   "swampertite": 1.0
+  },
+  "moves": {
+   "wavecrash": 0.9788,
+   "earthquake": 0.9707,
+   "icepunch": 0.8158,
+   "flipturn": 0.8126,
+   "protect": 0.1664
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2873
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.274
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.1657
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1142
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 12,
+     "atk": 32,
+     "spe": 22
+    },
+    "p": 0.07
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.041
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 14,
+     "atk": 30,
+     "spe": 22
+    },
+    "p": 0.0288
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0189
+   }
+  ]
+ },
+ "ditto": {
+  "species": "ditto",
+  "weight": 0.03067,
+  "mega_only": false,
+  "abilities": {
+   "imposter": 0.9834,
+   "limber": 0.0166
+  },
+  "items": {
+   "choicescarf": 0.9216,
+   "quickclaw": 0.0232,
+   "focussash": 0.0229
+  },
+  "moves": {
+   "transform": 1.0
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.4729
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.2246
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.099
+   },
+   {
+    "nature": "hardy",
+    "points": {
+     "hp": 32
+    },
+    "p": 0.0606
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "hp": 32,
+     "spe": 32
+    },
+    "p": 0.0398
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0385
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32
+    },
+    "p": 0.0361
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "def": 17,
+     "spd": 17
+    },
+    "p": 0.0286
+   }
+  ]
+ },
+ "skeledirge": {
+  "species": "skeledirge",
+  "weight": 0.03037,
+  "mega_only": false,
+  "abilities": {
+   "unaware": 0.9438,
+   "blaze": 0.0562
+  },
+  "items": {
+   "sitrusberry": 0.3483,
+   "airballoon": 0.2565,
+   "leftovers": 0.1848,
+   "rockyhelmet": 0.0819,
+   "kasibberry": 0.0477,
+   "shucaberry": 0.0303
+  },
+  "moves": {
+   "torchsong": 0.9661,
+   "slackoff": 0.9346,
+   "shadowball": 0.6725,
+   "willowisp": 0.6518,
+   "yawn": 0.2805,
+   "hex": 0.2572
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3248
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.2128
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 5,
+     "spd": 29
+    },
+    "p": 0.1337
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spd": 32
+    },
+    "p": 0.0894
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0856
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.069
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.0427
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32
+    },
+    "p": 0.042
+   }
+  ]
+ },
+ "rotomheat": {
+  "species": "rotomheat",
+  "weight": 0.02982,
+  "mega_only": false,
+  "abilities": {
+   "levitate": 1.0
+  },
+  "items": {
+   "leftovers": 0.304,
+   "sitrusberry": 0.251,
+   "choicescarf": 0.1878,
+   "rockyhelmet": 0.1187,
+   "chestoberry": 0.0554,
+   "lumberry": 0.0201
+  },
+  "moves": {
+   "overheat": 0.9813,
+   "voltswitch": 0.785,
+   "willowisp": 0.6479,
+   "painsplit": 0.4142,
+   "thunderbolt": 0.3667,
+   "nastyplot": 0.2124,
+   "trick": 0.1404
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3258
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1845
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spe": 2
+    },
+    "p": 0.098
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.0947
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 26,
+     "spa": 13,
+     "spd": 13,
+     "spe": 14
+    },
+    "p": 0.0901
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.0789
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.0701
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "spd": 32
+    },
+    "p": 0.0578
+   }
+  ]
+ },
+ "hatterene": {
+  "species": "hatterene",
+  "weight": 0.02841,
+  "mega_only": false,
+  "abilities": {
+   "magicbounce": 0.9809
+  },
+  "items": {
+   "sitrusberry": 0.3554,
+   "leftovers": 0.2156,
+   "airballoon": 0.1334,
+   "focussash": 0.0977,
+   "kasibberry": 0.0458,
+   "rockyhelmet": 0.038,
+   "babiriberry": 0.0361,
+   "lifeorb": 0.0289,
+   "ejectbutton": 0.0246
+  },
+  "moves": {
+   "trickroom": 0.618,
+   "drainingkiss": 0.5831,
+   "mysticalfire": 0.4686,
+   "psychicnoise": 0.4149,
+   "healingwish": 0.3551,
+   "psychic": 0.2914,
+   "calmmind": 0.2838,
+   "dazzlinggleam": 0.2402,
+   "mistyexplosion": 0.1708,
+   "nuzzle": 0.1516,
+   "psyshock": 0.1198
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3514
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.2082
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.1298
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0801
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.0754
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.057
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0539
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32
+    },
+    "p": 0.0441
+   }
+  ]
+ },
+ "excadrill": {
+  "species": "excadrill",
+  "weight": 0.02623,
+  "mega_only": false,
+  "abilities": {
+   "sandrush": 0.5768,
+   "moldbreaker": 0.4178
+  },
+  "items": {
+   "airballoon": 0.4003,
+   "lifeorb": 0.2145,
+   "focussash": 0.1631,
+   "choicescarf": 0.1447,
+   "leftovers": 0.0476
+  },
+  "moves": {
+   "earthquake": 0.9766,
+   "ironhead": 0.8614,
+   "swordsdance": 0.5889,
+   "rockslide": 0.527,
+   "rapidspin": 0.2348,
+   "substitute": 0.2195,
+   "rocktomb": 0.1678,
+   "stealthrock": 0.1403
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2676
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 7,
+     "spd": 4,
+     "spe": 23
+    },
+    "p": 0.2274
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 8,
+     "spe": 26
+    },
+    "p": 0.1533
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.1127
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0888
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 9,
+     "spd": 3,
+     "spe": 22
+    },
+    "p": 0.0544
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 30,
+     "def": 1,
+     "spd": 32,
+     "spe": 3
+    },
+    "p": 0.0509
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0449
+   }
+  ]
+ },
+ "dragapult": {
+  "species": "dragapult",
+  "weight": 0.02548,
+  "mega_only": false,
+  "abilities": {
+   "infiltrator": 0.6123,
+   "clearbody": 0.28,
+   "cursedbody": 0.1076
+  },
+  "items": {
+   "lifeorb": 0.4694,
+   "lightclay": 0.1903,
+   "choicescarf": 0.1446,
+   "focussash": 0.0743,
+   "expertbelt": 0.0441,
+   "leftovers": 0.0242
+  },
+  "moves": {
+   "shadowball": 0.6796,
+   "dracometeor": 0.5532,
+   "flamethrower": 0.3734,
+   "reflect": 0.3351,
+   "lightscreen": 0.2825,
+   "uturn": 0.2594,
+   "thunderbolt": 0.2337,
+   "dragondarts": 0.213,
+   "curse": 0.173,
+   "willowisp": 0.171,
+   "phantomforce": 0.1525,
+   "fireblast": 0.1481
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.5143
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0934
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.092
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0709
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0673
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0593
+   },
+   {
+    "nature": "rash",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0555
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0472
+   }
+  ]
+ },
+ "snorlax": {
+  "species": "snorlax",
+  "weight": 0.02482,
+  "mega_only": false,
+  "abilities": {
+   "thickfat": 0.925,
+   "immunity": 0.074
+  },
+  "items": {
+   "leftovers": 0.7753,
+   "chopleberry": 0.0854,
+   "sitrusberry": 0.0786,
+   "chestoberry": 0.0237,
+   "expertbelt": 0.0206
+  },
+  "moves": {
+   "icepunch": 0.7427,
+   "yawn": 0.7419,
+   "earthquake": 0.5212,
+   "heatcrash": 0.3738,
+   "thunderpunch": 0.2796,
+   "bodyslam": 0.2366,
+   "selfdestruct": 0.1907,
+   "rest": 0.1806,
+   "fissure": 0.1788,
+   "smackdown": 0.1351
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 6,
+     "atk": 10,
+     "def": 32,
+     "spd": 18
+    },
+    "p": 0.3843
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 20,
+     "def": 31,
+     "spd": 11
+    },
+    "p": 0.1589
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 8,
+     "atk": 20,
+     "def": 15,
+     "spd": 23
+    },
+    "p": 0.1261
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "def": 32
+    },
+    "p": 0.0904
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 20,
+     "def": 32,
+     "spd": 10
+    },
+    "p": 0.0765
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 20,
+     "def": 15,
+     "spd": 27
+    },
+    "p": 0.0649
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 8,
+     "def": 26,
+     "spd": 32
+    },
+    "p": 0.0608
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.038
+   }
+  ]
+ },
+ "gyarados": {
+  "species": "gyarados",
+  "weight": 0.02457,
+  "mega_only": false,
+  "abilities": {
+   "intimidate": 0.9903
+  },
+  "items": {
+   "rockyhelmet": 0.5573,
+   "leftovers": 0.1718,
+   "expertbelt": 0.1658,
+   "lumberry": 0.0335,
+   "chestoberry": 0.0215
+  },
+  "moves": {
+   "powerwhip": 0.8378,
+   "avalanche": 0.7296,
+   "earthquake": 0.5616,
+   "taunt": 0.47,
+   "waterfall": 0.4239,
+   "temperflare": 0.3706,
+   "aquatail": 0.1565,
+   "thunderwave": 0.121,
+   "dragondance": 0.119
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 32
+    },
+    "p": 0.2074
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "def": 3
+    },
+    "p": 0.1711
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 1,
+     "def": 32,
+     "spe": 1
+    },
+    "p": 0.1415
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 5,
+     "spe": 28
+    },
+    "p": 0.1117
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 29,
+     "def": 32,
+     "spe": 5
+    },
+    "p": 0.1071
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 21,
+     "atk": 32,
+     "def": 13
+    },
+    "p": 0.0929
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 10,
+     "def": 22,
+     "spe": 3
+    },
+    "p": 0.0847
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 29,
+     "atk": 32,
+     "def": 5
+    },
+    "p": 0.0837
+   }
+  ]
+ },
+ "greninjamega": {
+  "species": "greninja",
+  "weight": 0.02285,
+  "mega_only": true,
+  "abilities": {
+   "torrent": 1.0
+  },
+  "items": {
+   "greninjite": 1.0
+  },
+  "moves": {
+   "icebeam": 0.9797,
+   "sludgewave": 0.9115,
+   "darkpulse": 0.903,
+   "grassknot": 0.3087,
+   "watershuriken": 0.2393,
+   "surf": 0.1532,
+   "toxicspikes": 0.1472
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3547
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 8,
+     "spa": 32,
+     "spe": 26
+    },
+    "p": 0.1482
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 14,
+     "spa": 21,
+     "spe": 21
+    },
+    "p": 0.1094
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1013
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 24,
+     "spa": 19,
+     "spd": 1,
+     "spe": 22
+    },
+    "p": 0.0847
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 6,
+     "spa": 32,
+     "spe": 28
+    },
+    "p": 0.0801
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 12,
+     "def": 1,
+     "spa": 32,
+     "spe": 21
+    },
+    "p": 0.07
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 24,
+     "def": 2,
+     "spa": 20,
+     "spd": 1,
+     "spe": 19
+    },
+    "p": 0.0515
+   }
+  ]
+ },
+ "sylveon": {
+  "species": "sylveon",
+  "weight": 0.02224,
+  "mega_only": false,
+  "abilities": {
+   "pixilate": 0.9887,
+   "cutecharm": 0.0113
+  },
+  "items": {
+   "leftovers": 0.4302,
+   "sitrusberry": 0.1917,
+   "fairyfeather": 0.1447,
+   "babiriberry": 0.0741,
+   "lifeorb": 0.0669,
+   "rockyhelmet": 0.0522
+  },
+  "moves": {
+   "hypervoice": 0.9621,
+   "yawn": 0.6422,
+   "mysticalfire": 0.534,
+   "quickattack": 0.4989,
+   "wish": 0.4191,
+   "protect": 0.3606,
+   "hyperbeam": 0.2275
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 1,
+     "spe": 1
+    },
+    "p": 0.1771
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 21,
+     "def": 12,
+     "spa": 30,
+     "spe": 3
+    },
+    "p": 0.1642
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1448
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1171
+   },
+   {
+    "nature": "quiet",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spa": 32
+    },
+    "p": 0.1111
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spd": 2
+    },
+    "p": 0.1067
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spa": 16
+    },
+    "p": 0.0942
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.0848
+   }
+  ]
+ },
+ "scizor": {
+  "species": "scizor",
+  "weight": 0.02198,
+  "mega_only": false,
+  "abilities": {
+   "technician": 0.9876,
+   "swarm": 0.0123
+  },
+  "items": {
+   "rockyhelmet": 0.5432,
+   "sitrusberry": 0.1374,
+   "lifeorb": 0.1017,
+   "leftovers": 0.0876,
+   "metalcoat": 0.0834
+  },
+  "moves": {
+   "bulletpunch": 0.9897,
+   "uturn": 0.845,
+   "roost": 0.7441,
+   "knockoff": 0.2947,
+   "closecombat": 0.2672,
+   "swordsdance": 0.2496,
+   "curse": 0.2214,
+   "defog": 0.1066
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 32
+    },
+    "p": 0.197
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 32
+    },
+    "p": 0.1873
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1514
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.1471
+   },
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 32
+    },
+    "p": 0.1039
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.089
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 29,
+     "atk": 32,
+     "spe": 5
+    },
+    "p": 0.0626
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 22,
+     "atk": 30,
+     "def": 14
+    },
+    "p": 0.0618
+   }
+  ]
+ },
+ "empoleon": {
+  "species": "empoleon",
+  "weight": 0.02053,
+  "mega_only": false,
+  "abilities": {
+   "competitive": 0.8304,
+   "torrent": 0.1696
+  },
+  "items": {
+   "leftovers": 0.4075,
+   "shucaberry": 0.2747,
+   "airballoon": 0.1483,
+   "sitrusberry": 0.0705,
+   "redcard": 0.0627
+  },
+  "moves": {
+   "yawn": 0.7727,
+   "flipturn": 0.6122,
+   "icebeam": 0.6059,
+   "stealthrock": 0.5264,
+   "surf": 0.428,
+   "roost": 0.354,
+   "flashcannon": 0.3287,
+   "vacuumwave": 0.1878
+  },
+  "spreads": [
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 5,
+     "spd": 29
+    },
+    "p": 0.1978
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 12,
+     "spd": 22
+    },
+    "p": 0.181
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 22,
+     "def": 22,
+     "spd": 22
+    },
+    "p": 0.1309
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 32,
+     "spe": 2
+    },
+    "p": 0.1155
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.103
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0929
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.0918
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 15,
+     "spd": 19
+    },
+    "p": 0.0872
+   }
+  ]
+ },
+ "swampert": {
+  "species": "swampert",
+  "weight": 0.01873,
+  "mega_only": false,
+  "abilities": {
+   "torrent": 0.8314,
+   "damp": 0.1686
+  },
+  "items": {
+   "sitrusberry": 0.7405,
+   "leftovers": 0.135,
+   "rindoberry": 0.0593
+  },
+  "moves": {
+   "flipturn": 0.8962,
+   "stealthrock": 0.86,
+   "yawn": 0.8432,
+   "earthquake": 0.6673
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3142
+   },
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.1165
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 28,
+     "spd": 6
+    },
+    "p": 0.1084
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 21,
+     "spd": 13
+    },
+    "p": 0.1071
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "atk": 1,
+     "def": 1,
+     "spd": 32
+    },
+    "p": 0.0962
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 20,
+     "spd": 14
+    },
+    "p": 0.0953
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.082
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 26,
+     "spd": 8
+    },
+    "p": 0.0803
+   }
+  ]
+ },
+ "glimmoramega": {
+  "species": "glimmora",
+  "weight": 0.01772,
+  "mega_only": true,
+  "abilities": {
+   "toxicdebris": 1.0
+  },
+  "items": {
+   "glimmoranite": 1.0
+  },
+  "moves": {
+   "powergem": 0.9951,
+   "earthpower": 0.9694,
+   "sludgewave": 0.9407,
+   "energyball": 0.6267,
+   "spikyshield": 0.1327,
+   "rockpolish": 0.1168
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2547
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.2194
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1582
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1306
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0901
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.071
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0419
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 23,
+     "spa": 11,
+     "spe": 32
+    },
+    "p": 0.0341
+   }
+  ]
+ },
+ "armarouge": {
+  "species": "armarouge",
+  "weight": 0.0159,
+  "mega_only": false,
+  "abilities": {
+   "weakarmor": 0.9216,
+   "flashfire": 0.0784
+  },
+  "items": {
+   "focussash": 0.8713,
+   "lifeorb": 0.0395,
+   "charcoal": 0.0208
+  },
+  "moves": {
+   "armorcannon": 0.9713,
+   "expandingforce": 0.9186,
+   "destinybond": 0.5811,
+   "endure": 0.4326,
+   "aurasphere": 0.2941,
+   "psychicterrain": 0.2145,
+   "calmmind": 0.2143
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3447
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2453
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1315
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0831
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0827
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 3,
+     "spa": 4,
+     "spd": 29,
+     "spe": 30
+    },
+    "p": 0.0641
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 15,
+     "spa": 32,
+     "spe": 19
+    },
+    "p": 0.0265
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 26,
+     "spa": 32,
+     "spe": 8
+    },
+    "p": 0.0221
+   }
+  ]
+ },
+ "staraptormega": {
+  "species": "staraptor",
+  "weight": 0.0156,
+  "mega_only": true,
+  "abilities": {
+   "intimidate": 1.0
+  },
+  "items": {
+   "staraptite": 1.0
+  },
+  "moves": {
+   "closecombat": 1.0,
+   "bravebird": 0.9678,
+   "roost": 0.8714,
+   "blazekick": 0.7343,
+   "finalgambit": 0.1292
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spe": 32
+    },
+    "p": 0.2197
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2026
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1694
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.1368
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 31,
+     "atk": 3,
+     "spe": 32
+    },
+    "p": 0.1299
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 27,
+     "atk": 7,
+     "spe": 32
+    },
+    "p": 0.0818
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "spd": 13,
+     "spe": 22
+    },
+    "p": 0.0307
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "spd": 24,
+     "spe": 11
+    },
+    "p": 0.0291
+   }
+  ]
+ },
+ "blaziken": {
+  "species": "blaziken",
+  "weight": 0.01368,
+  "mega_only": false,
+  "abilities": {
+   "speedboost": 0.9607,
+   "blaze": 0.0393
+  },
+  "items": {
+   "lifeorb": 0.4448,
+   "focussash": 0.4105,
+   "leftovers": 0.0432
+  },
+  "moves": {
+   "closecombat": 0.7391,
+   "flareblitz": 0.6467,
+   "protect": 0.4213,
+   "detect": 0.4158,
+   "swordsdance": 0.3718,
+   "thunderpunch": 0.2588,
+   "batonpass": 0.1997,
+   "knockoff": 0.1137
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.7202
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1147
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0435
+   },
+   {
+    "nature": "naive",
+    "points": {
+     "atk": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0303
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 22,
+     "spd": 12
+    },
+    "p": 0.0256
+   },
+   {
+    "nature": "naughty",
+    "points": {
+     "atk": 27,
+     "spa": 7,
+     "spe": 32
+    },
+    "p": 0.0233
+   },
+   {
+    "nature": "lonely",
+    "points": {
+     "atk": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0218
+   },
+   {
+    "nature": "hasty",
+    "points": {
+     "atk": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0206
+   }
+  ]
+ },
+ "espathra": {
+  "species": "espathra",
+  "weight": 0.01327,
+  "mega_only": false,
+  "abilities": {
+   "speedboost": 0.9996
+  },
+  "items": {
+   "sitrusberry": 0.4128,
+   "focussash": 0.295,
+   "grassyseed": 0.1234,
+   "leftovers": 0.1023
+  },
+  "moves": {
+   "protect": 0.8866,
+   "calmmind": 0.7861,
+   "luminacrash": 0.7766,
+   "batonpass": 0.738,
+   "dazzlinggleam": 0.2059,
+   "shadowball": 0.1654,
+   "storedpower": 0.1519,
+   "roost": 0.1027
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 30,
+     "spd": 2,
+     "spe": 2
+    },
+    "p": 0.2105
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 31,
+     "def": 26,
+     "spd": 3,
+     "spe": 6
+    },
+    "p": 0.175
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 29,
+     "spa": 5
+    },
+    "p": 0.1224
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spd": 21,
+     "spe": 13
+    },
+    "p": 0.1134
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1085
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1011
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0987
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.0703
+   }
+  ]
+ },
+ "gengar": {
+  "species": "gengar",
+  "weight": 0.01203,
+  "mega_only": false,
+  "abilities": {
+   "cursedbody": 1.0
+  },
+  "items": {
+   "focussash": 0.943,
+   "choicescarf": 0.03,
+   "lifeorb": 0.0214
+  },
+  "moves": {
+   "icywind": 0.9048,
+   "shadowball": 0.5789,
+   "sludgewave": 0.4433,
+   "toxicspikes": 0.4427,
+   "hex": 0.4192,
+   "thunderwave": 0.3884,
+   "destinybond": 0.1853,
+   "willowisp": 0.1696,
+   "sludgebomb": 0.1203
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.4266
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 1,
+     "def": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3751
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0485
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0435
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0423
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0296
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0243
+   },
+   {
+    "nature": "hasty",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0101
+   }
+  ]
+ },
+ "tyranitarmega": {
+  "species": "tyranitar",
+  "weight": 0.01196,
+  "mega_only": true,
+  "abilities": {
+   "sandstream": 1.0
+  },
+  "items": {
+   "tyranitarite": 1.0
+  },
+  "moves": {
+   "icepunch": 0.7577,
+   "earthquake": 0.664,
+   "knockoff": 0.6327,
+   "stoneedge": 0.5829,
+   "dragondance": 0.4788,
+   "rockslide": 0.3608,
+   "superpower": 0.2186
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.4539
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 12,
+     "atk": 23,
+     "def": 2,
+     "spd": 1,
+     "spe": 28
+    },
+    "p": 0.3228
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0981
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0421
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 1,
+     "spe": 1
+    },
+    "p": 0.0224
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 9,
+     "atk": 25,
+     "spe": 32
+    },
+    "p": 0.0208
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 16,
+     "spd": 14,
+     "spe": 4
+    },
+    "p": 0.0202
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0197
+   }
+  ]
+ },
+ "annihilape": {
+  "species": "annihilape",
+  "weight": 0.01113,
+  "mega_only": false,
+  "abilities": {
+   "defiant": 0.7953,
+   "vitalspirit": 0.2016
+  },
+  "items": {
+   "leftovers": 0.5255,
+   "sitrusberry": 0.2399,
+   "chestoberry": 0.0627,
+   "rockyhelmet": 0.0511,
+   "lumberry": 0.0317,
+   "focussash": 0.0222
+  },
+  "moves": {
+   "ragefist": 0.9754,
+   "drainpunch": 0.9321,
+   "bulkup": 0.8542,
+   "taunt": 0.6594,
+   "stealthrock": 0.1245
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.1852
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.1825
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.1739
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 24,
+     "atk": 25,
+     "spd": 13,
+     "spe": 4
+    },
+    "p": 0.1704
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0943
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 22,
+     "spd": 32,
+     "spe": 12
+    },
+    "p": 0.0761
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 22,
+     "spd": 12
+    },
+    "p": 0.0638
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 22,
+     "spd": 8,
+     "spe": 4
+    },
+    "p": 0.0538
+   }
+  ]
+ },
+ "sableye": {
+  "species": "sableye",
+  "weight": 0.01083,
+  "mega_only": false,
+  "abilities": {
+   "prankster": 0.9879,
+   "keeneye": 0.0121
+  },
+  "items": {
+   "lightclay": 0.8122,
+   "focussash": 0.1302
+  },
+  "moves": {
+   "lightscreen": 0.823,
+   "recover": 0.8142,
+   "reflect": 0.8079,
+   "willowisp": 0.6404,
+   "encore": 0.2659,
+   "taunt": 0.2569,
+   "metalburst": 0.1274,
+   "foulplay": 0.1272
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.2183
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32
+    },
+    "p": 0.211
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1547
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 26,
+     "spd": 8
+    },
+    "p": 0.1284
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 14,
+     "spd": 20
+    },
+    "p": 0.1019
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 14,
+     "spd": 20
+    },
+    "p": 0.0657
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32
+    },
+    "p": 0.0644
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0557
+   }
+  ]
+ },
+ "araquanid": {
+  "species": "araquanid",
+  "weight": 0.00996,
+  "mega_only": false,
+  "abilities": {
+   "waterbubble": 0.9586,
+   "waterabsorb": 0.0414
+  },
+  "items": {
+   "redcard": 0.2758,
+   "sitrusberry": 0.2451,
+   "focussash": 0.168,
+   "mentalherb": 0.0744,
+   "mysticwater": 0.0702,
+   "leftovers": 0.0484,
+   "lifeorb": 0.0377
+  },
+  "moves": {
+   "stickyweb": 0.9264,
+   "liquidation": 0.7749,
+   "scaryface": 0.4118,
+   "mirrorcoat": 0.3456,
+   "endure": 0.2675,
+   "leechlife": 0.2422,
+   "endeavor": 0.2224,
+   "surf": 0.1723,
+   "lunge": 0.1329,
+   "icywind": 0.1107
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 26,
+     "def": 8,
+     "spe": 32
+    },
+    "p": 0.3991
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.1556
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.1445
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0899
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 26,
+     "def": 8,
+     "spe": 32
+    },
+    "p": 0.084
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "spd": 28,
+     "spe": 6
+    },
+    "p": 0.0687
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "def": 8,
+     "spd": 24
+    },
+    "p": 0.0293
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 28,
+     "atk": 32,
+     "spe": 6
+    },
+    "p": 0.0289
+   }
+  ]
+ },
+ "scizormega": {
+  "species": "scizor",
+  "weight": 0.00819,
+  "mega_only": true,
+  "abilities": {
+   "swarm": 1.0
+  },
+  "items": {
+   "scizorite": 1.0
+  },
+  "moves": {
+   "bulletpunch": 0.9891,
+   "swordsdance": 0.9194,
+   "closecombat": 0.5498,
+   "roost": 0.3973,
+   "knockoff": 0.3903,
+   "uturn": 0.2435,
+   "bugbite": 0.1424
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 20,
+     "atk": 32,
+     "spe": 14
+    },
+    "p": 0.3366
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.2714
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0964
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 22,
+     "atk": 30,
+     "def": 14
+    },
+    "p": 0.089
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "atk": 3,
+     "def": 18,
+     "spd": 9,
+     "spe": 4
+    },
+    "p": 0.062
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0613
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 1,
+     "spd": 1
+    },
+    "p": 0.0523
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0311
+   }
+  ]
+ },
+ "tinkaton": {
+  "species": "tinkaton",
+  "weight": 0.00787,
+  "mega_only": false,
+  "abilities": {
+   "moldbreaker": 0.9651,
+   "pickpocket": 0.0314
+  },
+  "items": {
+   "airballoon": 0.5927,
+   "leftovers": 0.1898,
+   "lifeorb": 0.0994,
+   "metalcoat": 0.0306,
+   "muscleband": 0.0262,
+   "focussash": 0.0247
+  },
+  "moves": {
+   "gigatonhammer": 0.9953,
+   "encore": 0.7341,
+   "stealthrock": 0.4601,
+   "knockoff": 0.4241,
+   "thunderwave": 0.3443,
+   "playrough": 0.2541,
+   "woodhammer": 0.152,
+   "icehammer": 0.1417,
+   "bulldoze": 0.1381,
+   "brickbreak": 0.1276,
+   "swordsdance": 0.1266
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2793
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 31,
+     "def": 16,
+     "spd": 19
+    },
+    "p": 0.1947
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 29,
+     "atk": 32,
+     "def": 4,
+     "spd": 1
+    },
+    "p": 0.1345
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "def": 4,
+     "spd": 8,
+     "spe": 22
+    },
+    "p": 0.1105
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 31,
+     "def": 10,
+     "spd": 25
+    },
+    "p": 0.0869
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0736
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "def": 6,
+     "spd": 8,
+     "spe": 20
+    },
+    "p": 0.0635
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 13,
+     "atk": 23,
+     "spd": 2,
+     "spe": 28
+    },
+    "p": 0.0569
+   }
+  ]
+ },
+ "espeon": {
+  "species": "espeon",
+  "weight": 0.00773,
+  "mega_only": false,
+  "abilities": {
+   "magicbounce": 0.9955
+  },
+  "items": {
+   "lightclay": 0.4209,
+   "choicescarf": 0.1724,
+   "airballoon": 0.1383,
+   "leftovers": 0.1057,
+   "focussash": 0.0874,
+   "lifeorb": 0.0213
+  },
+  "moves": {
+   "psychicnoise": 0.4656,
+   "yawn": 0.4202,
+   "reflect": 0.4196,
+   "lightscreen": 0.4165,
+   "psychic": 0.3294,
+   "alluringvoice": 0.2885,
+   "calmmind": 0.2791,
+   "shadowball": 0.2769,
+   "morningsun": 0.1916,
+   "trick": 0.1727,
+   "powergem": 0.1427,
+   "psyshock": 0.1073,
+   "grassknot": 0.1013
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 31,
+     "def": 6,
+     "spd": 1,
+     "spe": 28
+    },
+    "p": 0.4387
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.2114
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "spa": 12,
+     "spe": 22
+    },
+    "p": 0.0867
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 3,
+     "def": 6,
+     "spa": 32,
+     "spe": 25
+    },
+    "p": 0.0739
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spa": 14,
+     "spe": 2
+    },
+    "p": 0.0711
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "def": 10,
+     "spa": 30,
+     "spe": 24
+    },
+    "p": 0.0676
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 20,
+     "spe": 14
+    },
+    "p": 0.0263
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 10,
+     "spe": 22
+    },
+    "p": 0.0244
+   }
+  ]
+ },
+ "arcaninehisui": {
+  "species": "arcaninehisui",
+  "weight": 0.00766,
+  "mega_only": false,
+  "abilities": {
+   "rockhead": 0.9431,
+   "intimidate": 0.0447,
+   "flashfire": 0.0122
+  },
+  "items": {
+   "focussash": 0.6117,
+   "choicescarf": 0.2251,
+   "airballoon": 0.0928,
+   "lifeorb": 0.0294
+  },
+  "moves": {
+   "flareblitz": 0.987,
+   "headsmash": 0.9771,
+   "extremespeed": 0.8595,
+   "stealthrock": 0.347,
+   "wildcharge": 0.3168,
+   "closecombat": 0.3002
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.3049
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1872
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1495
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1495
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.133
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0421
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0172
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 17,
+     "atk": 32,
+     "spe": 17
+    },
+    "p": 0.0166
+   }
+  ]
+ },
+ "goodrahisui": {
+  "species": "goodrahisui",
+  "weight": 0.00765,
+  "mega_only": false,
+  "abilities": {
+   "gooey": 0.7217,
+   "sapsipper": 0.1686,
+   "shellarmor": 0.1097
+  },
+  "items": {
+   "leftovers": 0.5525,
+   "shucaberry": 0.2083,
+   "sitrusberry": 0.0479,
+   "chopleberry": 0.0467,
+   "expertbelt": 0.0446,
+   "rockyhelmet": 0.024
+  },
+  "moves": {
+   "flamethrower": 0.787,
+   "heavyslam": 0.6211,
+   "dragontail": 0.5627,
+   "icebeam": 0.5259,
+   "dracometeor": 0.3493,
+   "thunderbolt": 0.276,
+   "flashcannon": 0.2688,
+   "bodypress": 0.1163
+  },
+  "spreads": [
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 12,
+     "spa": 2,
+     "spd": 20
+    },
+    "p": 0.2511
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "atk": 6,
+     "def": 6,
+     "spd": 20
+    },
+    "p": 0.1891
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 6,
+     "spa": 8,
+     "spd": 20
+    },
+    "p": 0.147
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.1118
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 20,
+     "spa": 32,
+     "spe": 14
+    },
+    "p": 0.0832
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 6,
+     "spa": 20,
+     "spe": 8
+    },
+    "p": 0.0773
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 19,
+     "def": 15,
+     "spa": 32
+    },
+    "p": 0.0738
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0666
+   }
+  ]
+ },
+ "gallade": {
+  "species": "gallade",
+  "weight": 0.00733,
+  "mega_only": false,
+  "abilities": {
+   "sharpness": 0.9932
+  },
+  "items": {
+   "focussash": 0.4401,
+   "scopelens": 0.3322,
+   "choicescarf": 0.115,
+   "lumberry": 0.0548,
+   "lifeorb": 0.0206
+  },
+  "moves": {
+   "sacredsword": 0.9894,
+   "psychocut": 0.9864,
+   "leafblade": 0.7184,
+   "shadowsneak": 0.5462,
+   "shadowclaw": 0.199,
+   "nightslash": 0.1832
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.3076
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.2654
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 26,
+     "atk": 32,
+     "spe": 8
+    },
+    "p": 0.2159
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0721
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 31,
+     "atk": 32,
+     "spe": 3
+    },
+    "p": 0.0492
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0362
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 7,
+     "atk": 28,
+     "def": 17,
+     "spe": 14
+    },
+    "p": 0.0314
+   },
+   {
+    "nature": "brave",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.0222
+   }
+  ]
+ },
+ "kleavor": {
+  "species": "kleavor",
+  "weight": 0.00714,
+  "mega_only": false,
+  "abilities": {
+   "sharpness": 0.9905
+  },
+  "items": {
+   "focussash": 0.4857,
+   "choicescarf": 0.3746,
+   "redcard": 0.095,
+   "lifeorb": 0.0215
+  },
+  "moves": {
+   "stoneaxe": 0.9995,
+   "closecombat": 0.7507,
+   "xscissor": 0.713,
+   "uturn": 0.4609,
+   "nightslash": 0.3997,
+   "quickattack": 0.1793,
+   "brickbreak": 0.1235,
+   "tailwind": 0.1207
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.4876
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1902
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1094
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0968
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spd": 32
+    },
+    "p": 0.0487
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "spd": 25,
+     "spe": 9
+    },
+    "p": 0.0307
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 31,
+     "def": 1,
+     "spe": 32
+    },
+    "p": 0.0214
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0153
+   }
+  ]
+ },
+ "milotic": {
+  "species": "milotic",
+  "weight": 0.006,
+  "mega_only": false,
+  "abilities": {
+   "competitive": 0.9253,
+   "marvelscale": 0.0674
+  },
+  "items": {
+   "leftovers": 0.7548,
+   "sitrusberry": 0.127,
+   "lumberry": 0.0296,
+   "damprock": 0.0246
+  },
+  "moves": {
+   "scald": 0.9474,
+   "recover": 0.9466,
+   "icebeam": 0.5906,
+   "mirrorcoat": 0.4483,
+   "haze": 0.3905,
+   "substitute": 0.2266,
+   "flipturn": 0.1334
+  },
+  "spreads": [
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 31,
+     "def": 3,
+     "spd": 32
+    },
+    "p": 0.2755
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32
+    },
+    "p": 0.2502
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.1897
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.104
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.052
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 24,
+     "spd": 10
+    },
+    "p": 0.0501
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 31,
+     "def": 32,
+     "spd": 3
+    },
+    "p": 0.0442
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spd": 32
+    },
+    "p": 0.0343
+   }
+  ]
+ },
+ "salamence": {
+  "species": "salamence",
+  "weight": 0.00577,
+  "mega_only": false,
+  "abilities": {
+   "intimidate": 0.7629,
+   "moxie": 0.2371
+  },
+  "items": {
+   "lifeorb": 0.3299,
+   "choicescarf": 0.2836,
+   "rockyhelmet": 0.1865,
+   "leftovers": 0.1099,
+   "focussash": 0.0283,
+   "widelens": 0.0283
+  },
+  "moves": {
+   "dracometeor": 0.5561,
+   "fireblast": 0.3834,
+   "hydropump": 0.3798,
+   "hurricane": 0.2962,
+   "earthquake": 0.2921,
+   "dualwingbeat": 0.2774,
+   "outrage": 0.238,
+   "roost": 0.2363,
+   "flamethrower": 0.2287,
+   "tailwind": 0.1636
+  },
+  "spreads": [
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 31,
+     "def": 3,
+     "spa": 32
+    },
+    "p": 0.2442
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 27,
+     "def": 18,
+     "spe": 21
+    },
+    "p": 0.201
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1534
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spa": 32
+    },
+    "p": 0.1176
+   },
+   {
+    "nature": "sassy",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.102
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0974
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 27,
+     "def": 32,
+     "spd": 7
+    },
+    "p": 0.0444
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0401
+   }
+  ]
+ },
+ "whimsicott": {
+  "species": "whimsicott",
+  "weight": 0.00502,
+  "mega_only": false,
+  "abilities": {
+   "prankster": 0.9686,
+   "chlorophyll": 0.0291
+  },
+  "items": {
+   "focussash": 0.7314,
+   "leftovers": 0.1114,
+   "bigroot": 0.0347,
+   "mentalherb": 0.0247,
+   "rockyhelmet": 0.021
+  },
+  "moves": {
+   "moonblast": 0.9267,
+   "encore": 0.7122,
+   "memento": 0.5329,
+   "tailwind": 0.4478,
+   "taunt": 0.3593,
+   "endeavor": 0.1864,
+   "leechseed": 0.1736,
+   "substitute": 0.1502
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.4342
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1914
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 0.134
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0887
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0825
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 11,
+     "spa": 4,
+     "spd": 19
+    },
+    "p": 0.0311
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 28,
+     "def": 25,
+     "spe": 13
+    },
+    "p": 0.0227
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "def": 1,
+     "spa": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0155
+   }
+  ]
+ },
+ "garchompmega": {
+  "species": "garchomp",
+  "weight": 0.00485,
+  "mega_only": true,
+  "abilities": {
+   "sandveil": 1.0
+  },
+  "items": {
+   "garchompite": 1.0
+  },
+  "moves": {
+   "earthquake": 0.9216,
+   "scaleshot": 0.8247,
+   "swordsdance": 0.7197,
+   "substitute": 0.3239,
+   "stoneedge": 0.2673,
+   "firefang": 0.131,
+   "rocktomb": 0.1166,
+   "stealthrock": 0.1122,
+   "dracometeor": 0.1048
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.3048
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 9,
+     "atk": 32,
+     "spe": 25
+    },
+    "p": 0.2227
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1578
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1337
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0893
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0383
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 10,
+     "atk": 32,
+     "spe": 24
+    },
+    "p": 0.0299
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 10,
+     "atk": 32,
+     "spe": 24
+    },
+    "p": 0.0234
+   }
+  ]
+ },
+ "floetteeternal": {
+  "species": "floetteeternal",
+  "weight": 0.00465,
+  "mega_only": false,
+  "abilities": {
+   "flowerveil": 0.9417,
+   "symbiosis": 0.0583
+  },
+  "items": {
+   "choicescarf": 0.9603
+  },
+  "moves": {
+   "lightofruin": 0.9998,
+   "moonblast": 0.9916,
+   "trick": 0.9459,
+   "psychic": 0.7391
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.4349
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 4,
+     "spa": 32,
+     "spe": 30
+    },
+    "p": 0.2596
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.1692
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 30
+    },
+    "p": 0.0735
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 4,
+     "spa": 32,
+     "spe": 30
+    },
+    "p": 0.0572
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 9,
+     "spa": 32,
+     "spe": 25
+    },
+    "p": 0.0026
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 1,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0018
+   },
+   {
+    "nature": "hasty",
+    "points": {
+     "atk": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0012
+   }
+  ]
+ },
+ "indeedeef": {
+  "species": "indeedeef",
+  "weight": 0.00269,
+  "mega_only": false,
+  "abilities": {
+   "psychicsurge": 0.9964
+  },
+  "items": {
+   "psychicseed": 0.3324,
+   "rockyhelmet": 0.2117,
+   "terrainextender": 0.1902,
+   "colburberry": 0.0738,
+   "leftovers": 0.0649,
+   "choicescarf": 0.0361,
+   "focussash": 0.0238,
+   "ejectbutton": 0.022,
+   "sitrusberry": 0.0217
+  },
+  "moves": {
+   "trickroom": 0.5232,
+   "healingwish": 0.3929,
+   "mysticalfire": 0.3522,
+   "batonpass": 0.3517,
+   "calmmind": 0.3511,
+   "psychic": 0.3405,
+   "terrainpulse": 0.2903,
+   "followme": 0.182,
+   "reflect": 0.1521,
+   "lightscreen": 0.1513,
+   "alluringvoice": 0.1436,
+   "storedpower": 0.1333,
+   "substitute": 0.1277
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.5457
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.1296
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0954
+   },
+   {
+    "nature": "relaxed",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0633
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.0504
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 20,
+     "spd": 14
+    },
+    "p": 0.0403
+   },
+   {
+    "nature": "calm",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.0383
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 30,
+     "spa": 4,
+     "spe": 32
+    },
+    "p": 0.0368
+   }
+  ]
+ },
+ "vivillon": {
+  "species": "vivillon",
+  "weight": 0.00234,
+  "mega_only": false,
+  "abilities": {
+   "compoundeyes": 0.9656,
+   "shielddust": 0.0344
+  },
+  "items": {
+   "leftovers": 0.7386,
+   "focussash": 0.2462
+  },
+  "moves": {
+   "sleeppowder": 0.9978,
+   "quiverdance": 0.9738,
+   "hurricane": 0.9681,
+   "substitute": 0.7705,
+   "bugbuzz": 0.1224
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.3557
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 6,
+     "def": 28,
+     "spe": 32
+    },
+    "p": 0.2009
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spa": 2,
+     "spe": 32
+    },
+    "p": 0.1604
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 32,
+     "spe": 32
+    },
+    "p": 0.108
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "def": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0869
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "hp": 2,
+     "spa": 32,
+     "spe": 32
+    },
+    "p": 0.0452
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 14,
+     "spa": 20,
+     "spe": 32
+    },
+    "p": 0.025
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "hp": 6,
+     "spa": 28,
+     "spe": 32
+    },
+    "p": 0.018
+   }
+  ]
+ },
+ "staraptor": {
+  "species": "staraptor",
+  "weight": 0.00231,
+  "mega_only": false,
+  "abilities": {
+   "intimidate": 0.5659,
+   "reckless": 0.4341
+  },
+  "items": {
+   "choicescarf": 0.9128,
+   "sharpbeak": 0.0547
+  },
+  "moves": {
+   "bravebird": 0.874,
+   "closecombat": 0.8343,
+   "uturn": 0.7298,
+   "finalgambit": 0.6772,
+   "doubleedge": 0.3985,
+   "blazekick": 0.1448
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spe": 32
+    },
+    "p": 0.5252
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 1,
+     "atk": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.1797
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0996
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0788
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0379
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0351
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0258
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0179
+   }
+  ]
+ },
+ "maushold": {
+  "species": "maushold",
+  "weight": 0.00222,
+  "mega_only": false,
+  "abilities": {
+   "technician": 0.8908,
+   "cheekpouch": 0.1037
+  },
+  "items": {
+   "widelens": 0.6595,
+   "kingsrock": 0.2041,
+   "sitrusberry": 0.1078
+  },
+  "moves": {
+   "tidyup": 0.9123,
+   "populationbomb": 0.8967,
+   "bite": 0.5858,
+   "encore": 0.4935,
+   "batonpass": 0.2727,
+   "playrough": 0.1465,
+   "superfang": 0.1291,
+   "taunt": 0.1137,
+   "bulletseed": 0.1098
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.5235
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 12,
+     "atk": 32,
+     "spe": 22
+    },
+    "p": 0.1348
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spe": 2
+    },
+    "p": 0.0733
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spe": 32
+    },
+    "p": 0.0711
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 25,
+     "spd": 7,
+     "spe": 2
+    },
+    "p": 0.0568
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 24,
+     "def": 5,
+     "spe": 4
+    },
+    "p": 0.0539
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0447
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0418
+   }
+  ]
+ },
+ "metagross": {
+  "species": "metagross",
+  "weight": 0.00181,
+  "mega_only": false,
+  "abilities": {
+   "clearbody": 1.0
+  },
+  "items": {
+   "sitrusberry": 0.8185,
+   "lifeorb": 0.0458,
+   "expertbelt": 0.0288,
+   "rockyhelmet": 0.0287,
+   "airballoon": 0.0272
+  },
+  "moves": {
+   "psychicfangs": 0.92,
+   "bulletpunch": 0.8938,
+   "meteormash": 0.893,
+   "earthquake": 0.8516,
+   "icepunch": 0.158
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 30,
+     "atk": 32,
+     "spd": 4
+    },
+    "p": 0.7876
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.0772
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 12,
+     "atk": 32,
+     "spe": 22
+    },
+    "p": 0.031
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0281
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 26,
+     "atk": 32,
+     "spe": 8
+    },
+    "p": 0.0258
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "def": 2
+    },
+    "p": 0.0223
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.0187
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0094
+   }
+  ]
+ },
+ "sableyemega": {
+  "species": "sableye",
+  "weight": 0.00145,
+  "mega_only": true,
+  "abilities": {
+   "keeneye": 1.0
+  },
+  "items": {
+   "sablenite": 1.0
+  },
+  "moves": {
+   "recover": 0.9769,
+   "willowisp": 0.871,
+   "foulplay": 0.6568,
+   "encore": 0.3603,
+   "taunt": 0.2078,
+   "calmmind": 0.2022,
+   "knockoff": 0.1467,
+   "hex": 0.1368,
+   "reflect": 0.1048,
+   "disable": 0.1014
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.3176
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 21,
+     "spd": 13
+    },
+    "p": 0.2423
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 18,
+     "spd": 16
+    },
+    "p": 0.1465
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spd": 32
+    },
+    "p": 0.0786
+   },
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 15,
+     "spd": 19
+    },
+    "p": 0.0696
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 14,
+     "spd": 20
+    },
+    "p": 0.0551
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.048
+   },
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 15,
+     "spd": 19
+    },
+    "p": 0.0425
+   }
+  ]
+ },
+ "golisopod": {
+  "species": "golisopod",
+  "weight": 0.00118,
+  "mega_only": false,
+  "abilities": {
+   "emergencyexit": 1.0
+  },
+  "items": {
+   "lifeorb": 0.7752,
+   "leftovers": 0.0904,
+   "sitrusberry": 0.0466,
+   "silverpowder": 0.0261
+  },
+  "moves": {
+   "firstimpression": 0.9812,
+   "liquidation": 0.6493,
+   "leechlife": 0.6132,
+   "aquajet": 0.5945,
+   "suckerpunch": 0.4305,
+   "ironhead": 0.2147,
+   "swordsdance": 0.193,
+   "closecombat": 0.1324
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.4979
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 21,
+     "spd": 13
+    },
+    "p": 0.2543
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 23,
+     "atk": 32,
+     "spe": 11
+    },
+    "p": 0.0989
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0769
+   },
+   {
+    "nature": "careful",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spd": 2
+    },
+    "p": 0.0235
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 18,
+     "atk": 32,
+     "spd": 16
+    },
+    "p": 0.0194
+   },
+   {
+    "nature": "brave",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spd": 32
+    },
+    "p": 0.016
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 0.0132
+   }
+  ]
+ },
+ "excadrillmega": {
+  "species": "excadrill",
+  "weight": 0.00062,
+  "mega_only": true,
+  "abilities": {
+   "sandrush": 1.0
+  },
+  "items": {
+   "excadrite": 1.0
+  },
+  "moves": {
+   "ironhead": 0.9956,
+   "earthquake": 0.9807,
+   "rockslide": 0.6654,
+   "rapidspin": 0.5334,
+   "swordsdance": 0.4209,
+   "stealthrock": 0.1006
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.8072
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.1676
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spd": 2,
+     "spe": 32
+    },
+    "p": 0.0112
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 4,
+     "atk": 26,
+     "def": 4,
+     "spe": 32
+    },
+    "p": 0.0076
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0026
+   },
+   {
+    "nature": "jolly",
+    "points": {},
+    "p": 0.002
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 32,
+     "spe": 2
+    },
+    "p": 0.0013
+   },
+   {
+    "nature": "hardy",
+    "points": {
+     "spa": 10
+    },
+    "p": 0.0006
+   }
+  ]
+ },
+ "gallademega": {
+  "species": "gallade",
+  "weight": 0.00046,
+  "mega_only": true,
+  "abilities": {
+   "steadfast": 1.0
+  },
+  "items": {
+   "galladite": 1.0
+  },
+  "moves": {
+   "tripleaxel": 0.6745,
+   "sacredsword": 0.4727,
+   "closecombat": 0.4251,
+   "zenheadbutt": 0.361,
+   "psychocut": 0.3332,
+   "shadowsneak": 0.2645,
+   "swordsdance": 0.2557,
+   "leafblade": 0.253,
+   "knockoff": 0.173,
+   "thunderpunch": 0.1655,
+   "drainpunch": 0.128,
+   "icepunch": 0.1119
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.5607
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 16,
+     "atk": 25,
+     "spe": 25
+    },
+    "p": 0.1506
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "hp": 2,
+     "atk": 32,
+     "spe": 32
+    },
+    "p": 0.113
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 8,
+     "atk": 32,
+     "spe": 26
+    },
+    "p": 0.0537
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 28,
+     "atk": 5,
+     "spd": 1,
+     "spe": 32
+    },
+    "p": 0.0487
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "def": 2,
+     "spe": 32
+    },
+    "p": 0.0263
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 6,
+     "atk": 32,
+     "spe": 28
+    },
+    "p": 0.0257
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "hp": 32,
+     "atk": 2,
+     "spe": 32
+    },
+    "p": 0.0213
+   }
+  ]
+ }
+}

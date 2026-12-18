@@ -1,0 +1,529 @@
+{
+ "_note": "입국 포켓몬 초기 풀 v0 (임시값). 확률은 수작업 초기값이며 학습 중 승률을 따라 갱신된다. 기술은 엔진 지원 기술만.",
+ "garchomp": {
+  "abilities": {
+   "roughskin": 1.0
+  },
+  "items": {
+   "garchompite": 0.4,
+   "choicescarf": 0.3,
+   "lifeorb": 0.3
+  },
+  "moves": {
+   "earthquake": 1.0,
+   "dragonclaw": 0.6,
+   "stoneedge": 0.5,
+   "swordsdance": 0.5,
+   "firefang": 0.3,
+   "stealthrock": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.7
+   },
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.3
+   }
+  ]
+ },
+ "gengar": {
+  "abilities": {
+   "cursedbody": 1.0
+  },
+  "items": {
+   "gengarite": 0.5,
+   "focussash": 0.3,
+   "choicespecs": 0.2
+  },
+  "moves": {
+   "shadowball": 1.0,
+   "sludgebomb": 0.9,
+   "focusblast": 0.4,
+   "willowisp": 0.4,
+   "taunt": 0.3,
+   "dazzlinggleam": 0.3,
+   "thunderbolt": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "dragonite": {
+  "abilities": {
+   "multiscale": 1.0
+  },
+  "items": {
+   "choiceband": 0.3,
+   "lumberry": 0.4,
+   "leftovers": 0.3
+  },
+  "moves": {
+   "extremespeed": 0.8,
+   "dragondance": 0.6,
+   "earthquake": 0.6,
+   "firepunch": 0.4,
+   "roost": 0.4,
+   "ironhead": 0.3,
+   "dragonclaw": 0.4
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "hp": 32,
+     "spe": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "corviknight": {
+  "abilities": {
+   "pressure": 0.4,
+   "mirrorarmor": 0.6
+  },
+  "items": {
+   "leftovers": 0.6,
+   "rockyhelmet": 0.4
+  },
+  "moves": {
+   "bravebird": 0.9,
+   "roost": 0.9,
+   "uturn": 0.7,
+   "bodypress": 0.5,
+   "irondefense": 0.4,
+   "taunt": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "impish",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "gholdengo": {
+  "abilities": {
+   "goodasgold": 1.0
+  },
+  "items": {
+   "choicescarf": 0.4,
+   "choicespecs": 0.3,
+   "leftovers": 0.3
+  },
+  "moves": {
+   "makeitrain": 1.0,
+   "shadowball": 1.0,
+   "nastyplot": 0.4,
+   "recover": 0.4,
+   "focusblast": 0.3,
+   "thunderwave": 0.2
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.6
+   },
+   {
+    "nature": "modest",
+    "points": {
+     "spa": 32,
+     "hp": 32,
+     "spe": 2
+    },
+    "p": 0.4
+   }
+  ]
+ },
+ "rotomwash": {
+  "abilities": {
+   "levitate": 1.0
+  },
+  "items": {
+   "leftovers": 0.6,
+   "choicescarf": 0.2,
+   "sitrusberry": 0.2
+  },
+  "moves": {
+   "hydropump": 0.8,
+   "voltswitch": 1.0,
+   "willowisp": 0.7,
+   "thunderbolt": 0.4,
+   "protect": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spa": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "charizard": {
+  "abilities": {
+   "blaze": 0.5,
+   "solarpower": 0.5
+  },
+  "items": {
+   "charizarditey": 0.5,
+   "charizarditex": 0.3,
+   "choicespecs": 0.2
+  },
+  "moves": {
+   "flamethrower": 0.8,
+   "airslash": 0.6,
+   "dragonpulse": 0.4,
+   "focusblast": 0.3,
+   "flareblitz": 0.3,
+   "dragonclaw": 0.3,
+   "earthquake": 0.3,
+   "dragondance": 0.3,
+   "roost": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.7
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.3
+   }
+  ]
+ },
+ "metagross": {
+  "abilities": {
+   "clearbody": 1.0
+  },
+  "items": {
+   "metagrossite": 0.5,
+   "choiceband": 0.2,
+   "assaultvest": 0.3
+  },
+  "moves": {
+   "meteormash": 1.0,
+   "zenheadbutt": 0.6,
+   "earthquake": 0.6,
+   "bulletpunch": 0.6,
+   "icepunch": 0.4,
+   "stealthrock": 0.2
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "tyranitar": {
+  "abilities": {
+   "sandstream": 1.0
+  },
+  "items": {
+   "tyranitarite": 0.4,
+   "assaultvest": 0.3,
+   "choiceband": 0.3
+  },
+  "moves": {
+   "stoneedge": 0.8,
+   "crunch": 0.6,
+   "knockoff": 0.5,
+   "earthquake": 0.7,
+   "dragondance": 0.4,
+   "stealthrock": 0.4,
+   "firepunch": 0.3,
+   "icebeam": 0.2
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "hp": 32,
+     "spe": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "excadrill": {
+  "abilities": {
+   "sandrush": 0.6,
+   "moldbreaker": 0.4
+  },
+  "items": {
+   "focussash": 0.4,
+   "lifeorb": 0.3,
+   "airballoon": 0.3
+  },
+  "moves": {
+   "earthquake": 1.0,
+   "ironhead": 0.8,
+   "rockslide": 0.6,
+   "swordsdance": 0.5,
+   "stealthrock": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "gyarados": {
+  "abilities": {
+   "intimidate": 0.8,
+   "moxie": 0.2
+  },
+  "items": {
+   "gyaradosite": 0.4,
+   "lumberry": 0.3,
+   "leftovers": 0.3
+  },
+  "moves": {
+   "waterfall": 1.0,
+   "dragondance": 0.8,
+   "earthquake": 0.5,
+   "icefang": 0.4,
+   "taunt": 0.3,
+   "crunch": 0.4,
+   "thunderwave": 0.2
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "volcarona": {
+  "abilities": {
+   "flamebody": 1.0
+  },
+  "items": {
+   "leftovers": 0.4,
+   "lumberry": 0.3,
+   "lifeorb": 0.3
+  },
+  "moves": {
+   "quiverdance": 1.0,
+   "fierydance": 0.6,
+   "flamethrower": 0.4,
+   "bugbuzz": 0.7,
+   "gigadrain": 0.4,
+   "roost": 0.4
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "clefable": {
+  "abilities": {
+   "magicguard": 0.6,
+   "unaware": 0.4
+  },
+  "items": {
+   "clefablite": 0.3,
+   "leftovers": 0.5,
+   "lifeorb": 0.2
+  },
+  "moves": {
+   "moonblast": 1.0,
+   "calmmind": 0.5,
+   "thunderwave": 0.5,
+   "flamethrower": 0.4,
+   "stealthrock": 0.3,
+   "protect": 0.2,
+   "softboiled": 0.6
+  },
+  "spreads": [
+   {
+    "nature": "bold",
+    "points": {
+     "hp": 32,
+     "def": 32,
+     "spd": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "lucario": {
+  "abilities": {
+   "innerfocus": 0.5,
+   "justified": 0.5
+  },
+  "items": {
+   "lucarionite": 0.5,
+   "focussash": 0.3,
+   "lifeorb": 0.2
+  },
+  "moves": {
+   "closecombat": 0.7,
+   "aurasphere": 0.5,
+   "flashcannon": 0.4,
+   "meteormash": 0.5,
+   "extremespeed": 0.5,
+   "swordsdance": 0.4,
+   "nastyplot": 0.3,
+   "vacuumwave": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.5
+   },
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.5
+   }
+  ]
+ },
+ "scizor": {
+  "abilities": {
+   "technician": 1.0
+  },
+  "items": {
+   "scizorite": 0.4,
+   "choiceband": 0.4,
+   "leftovers": 0.2
+  },
+  "moves": {
+   "bulletpunch": 1.0,
+   "uturn": 0.8,
+   "swordsdance": 0.6,
+   "closecombat": 0.4,
+   "knockoff": 0.5,
+   "roost": 0.3
+  },
+  "spreads": [
+   {
+    "nature": "adamant",
+    "points": {
+     "atk": 32,
+     "hp": 32,
+     "spe": 2
+    },
+    "p": 1.0
+   }
+  ]
+ },
+ "dragapult": {
+  "abilities": {
+   "clearbody": 0.5,
+   "infiltrator": 0.5
+  },
+  "items": {
+   "choicespecs": 0.3,
+   "choiceband": 0.3,
+   "lifeorb": 0.4
+  },
+  "moves": {
+   "shadowball": 0.6,
+   "dracometeor": 0.6,
+   "uturn": 0.6,
+   "willowisp": 0.3,
+   "flamethrower": 0.3,
+   "thunderbolt": 0.3,
+   "dragonclaw": 0.3,
+   "dragondarts": 0.7
+  },
+  "spreads": [
+   {
+    "nature": "timid",
+    "points": {
+     "spa": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.6
+   },
+   {
+    "nature": "jolly",
+    "points": {
+     "atk": 32,
+     "spe": 32,
+     "hp": 2
+    },
+    "p": 0.4
+   }
+  ]
+ }
+}
